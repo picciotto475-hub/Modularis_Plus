@@ -1,0 +1,10 @@
+{
+  "priority": 500,
+  "style": "modularis_plus:modular",
+  "filter": {
+    "type": "obscure_tooltips:mod",
+    "mods": [
+      "miapi"
+    ]
+  }
+}

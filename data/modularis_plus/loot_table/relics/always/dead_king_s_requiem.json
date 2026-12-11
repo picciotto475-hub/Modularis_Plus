@@ -1,0 +1,73 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "irons_spellbooks",
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_scythe",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handle/polearm",
+                  "data": {
+                    "miapi:material": "modularis:irons_spellbooks/arcane_ingot",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "polearm_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_dead_king_s_requiem"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "0": {
+                      "key": "tm_arsenal:blade/scythe",
+                      "data": {
+                        "miapi:material": "modularis:irons_spellbooks/mithril_ingot"
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶜄󶜥󶜡󶜤󶛠󶜋󶜩󶜮󶜧󶛧󶜳󶛠󶜒󶜥󶜱󶜵󶜩󶜥󶜭\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "legendary"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

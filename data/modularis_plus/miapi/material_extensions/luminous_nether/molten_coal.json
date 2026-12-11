@@ -1,0 +1,242 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "luminous_nether"
+  },
+  "key": "modularis:luminous_nether/molten_coal",
+  "groups": [
+    "modularis_plus_blazing"
+  ],
+  "modularis_plus_count_blazing": 1,
+  "modularis_plus_count_stone": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_colossus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.colossus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.colossus.description"
+          }
+        },
+        "modularis_plus_quake_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.quake_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quake_hammer.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_thermal_shock": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.thermal_shock"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.thermal_shock.description"
+          }
+        },
+        "modularis_plus_toxic_fumes": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.toxic_fumes"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.toxic_fumes.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_bedrock": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.bedrock"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bedrock.description"
+          }
+        },
+        "modularis_plus_dragonfire_ward": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.dragonfire_ward"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dragonfire_ward.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_pacifist": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.pacifist"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pacifist.description"
+          }
+        },
+        "modularis_plus_quarry_rhythm": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.quarry_rhythm"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quarry_rhythm.description"
+          }
+        },
+        "modularis_plus_smelting_touch": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.smelting_touch"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.smelting_touch.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_burning_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.burning_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.burning_knuckles.description"
+          }
+        },
+        "modularis_plus_ember_heart": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.ember_heart"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ember_heart.description"
+          }
+        },
+        "modularis_plus_flame_lance": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.flame_lance"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.flame_lance.description"
+          }
+        },
+        "modularis_plus_heat_shield": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.heat_shield"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.heat_shield.description"
+          }
+        },
+        "modularis_plus_searing_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.searing_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.searing_edge.description"
+          }
+        },
+        "modularis_plus_wildfire": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.wildfire"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wildfire.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_flame_bow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.flame_bow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.flame_bow.description"
+          }
+        },
+        "modularis_plus_ignite": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.ignite"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ignite.description"
+          }
+        }
+      }
+    }
+  }
+}

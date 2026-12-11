@@ -1,0 +1,76 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "irons_jewelry"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_emberheart_sabre",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "4",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],2)"
+      },
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_emberheart_sabre": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.emberheart_sabre"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.emberheart_sabre.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚥󶛍󶛂󶛅󶛒󶚀󶚨󶛅󶛁󶛒󶛔",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

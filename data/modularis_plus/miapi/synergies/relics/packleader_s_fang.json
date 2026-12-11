@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "naturalist"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_packleader_s_fang",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:relic_alpha_howl",
+          "type": "miapi:command",
+          "priority": 6,
+          "data": {
+            "command": [
+              "execute store result score @s mp_relic run return 4"
+            ],
+            "min_hold": 10,
+            "cooldown": 600
+          }
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_packleader_s_fang": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.packleader_s_fang"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.packleader_s_fang.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚡󶛌󶛐󶛈󶛁󶚀󶚨󶛏󶛗󶛌",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

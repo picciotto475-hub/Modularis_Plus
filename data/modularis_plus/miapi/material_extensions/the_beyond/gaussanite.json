@@ -1,0 +1,220 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "the_beyond"
+  },
+  "key": "modularis:the_beyond/gaussanite",
+  "groups": [
+    "modularis_plus_astral",
+    "modularis_plus_magnetic"
+  ],
+  "modularis_plus_count_astral": 1,
+  "modularis_plus_count_magnetic": 1,
+  "modularis_plus_count_stone": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_colossus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.colossus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.colossus.description"
+          }
+        },
+        "modularis_plus_quake_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.quake_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quake_hammer.description"
+          }
+        },
+        "modularis_plus_repulsion": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.repulsion"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.repulsion.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_anchor": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.anchor"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.anchor.description"
+          }
+        },
+        "modularis_plus_bedrock": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.bedrock"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bedrock.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_weightless": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.weightless"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.weightless.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_magnet_shovel": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.magnet_shovel"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.magnet_shovel.description"
+          }
+        },
+        "modularis_plus_pacifist": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.pacifist"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pacifist.description"
+          }
+        },
+        "modularis_plus_quarry_rhythm": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.quarry_rhythm"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quarry_rhythm.description"
+          }
+        },
+        "modularis_plus_vein_seeker": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.vein_seeker"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.vein_seeker.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_starshot": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.starshot"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.starshot.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_seraph_wings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.seraph_wings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.seraph_wings.description"
+          }
+        },
+        "modularis_plus_star_compass": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.star_compass"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.star_compass.description"
+          }
+        },
+        "modularis_plus_tailwind": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.tailwind"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tailwind.description"
+          }
+        },
+        "modularis_plus_thermal_wings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.thermal_wings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.thermal_wings.description"
+          }
+        }
+      }
+    }
+  }
+}

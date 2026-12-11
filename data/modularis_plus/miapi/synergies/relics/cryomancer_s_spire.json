@@ -1,0 +1,90 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "irons_spellbooks"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_cryomancer_s_spire",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:ice_spell_power",
+          "value": "0.3",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "2",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "on_attack_potion": [
+        {
+          "potion": "irons_spellbooks:frostbite",
+          "duration": 80,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "irons_spellbooks:chilled",
+          "amplifier": 1,
+          "duration": 80,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_cryomancer_s_spire": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.cryomancer_s_spire"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.cryomancer_s_spire.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚷󶛉󶛎󶛔󶛅󶛒󶚇󶛓󶚀󶚧󶛒󶛁󶛓󶛐",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

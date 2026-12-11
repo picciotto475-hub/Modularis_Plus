@@ -1,0 +1,138 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "the_beyond"
+  },
+  "key": "modularis:the_beyond/lantern_shed",
+  "groups": [
+    "modularis_plus_blessed"
+  ],
+  "modularis_plus_count_blessed": 1,
+  "modularis_plus_count_fabric": 1,
+  "properties": {
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_halo": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.halo"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.halo.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_grace": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.grace"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.grace.description"
+          }
+        },
+        "modularis_plus_holy_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.holy_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.holy_knuckles.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_dancer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.dancer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dancer.description"
+          }
+        },
+        "modularis_plus_hush": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.hush"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hush.description"
+          }
+        },
+        "modularis_plus_woven": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.woven"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.woven.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_seraph_wings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.seraph_wings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.seraph_wings.description"
+          }
+        },
+        "modularis_plus_updraft_leggings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.updraft_leggings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.updraft_leggings.description"
+          }
+        },
+        "modularis_plus_wingsuit": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.wingsuit"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wingsuit.description"
+          }
+        }
+      }
+    }
+  }
+}

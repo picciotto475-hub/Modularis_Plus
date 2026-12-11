@@ -1,0 +1,247 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/frost_crystal_shard",
+  "groups": [
+    "modularis_plus_frozen"
+  ],
+  "modularis_plus_count_crystal": 1,
+  "modularis_plus_count_frozen": 1,
+  "modularis_plus_count_gem": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_brilliance": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.brilliance"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.brilliance.description"
+          }
+        },
+        "modularis_plus_crystal_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.crystal_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.crystal_edge.description"
+          }
+        },
+        "modularis_plus_faceted": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.faceted"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.faceted.description"
+          }
+        },
+        "modularis_plus_glass_cannon": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_cannon"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_cannon.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_frost_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.frost_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.frost_edge.description"
+          }
+        },
+        "modularis_plus_frostbite_fists": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.frostbite_fists"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.frostbite_fists.description"
+          }
+        },
+        "modularis_plus_glacial_pike": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.glacial_pike"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glacial_pike.description"
+          }
+        },
+        "modularis_plus_permafrost": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.permafrost"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.permafrost.description"
+          }
+        },
+        "modularis_plus_shatter": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.shatter"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shatter.description"
+          }
+        },
+        "modularis_plus_thermal_shock": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.thermal_shock"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.thermal_shock.description"
+          }
+        },
+        "modularis_plus_time_warp": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.time_warp"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.time_warp.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_frostbite": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.frostbite"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.frostbite.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_frost_walk": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.frost_walk"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.frost_walk.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_lucky_strike": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.lucky_strike"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.lucky_strike.description"
+          }
+        },
+        "modularis_plus_plunder": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.plunder"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.plunder.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_arcane_focus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_focus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_focus.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_chill": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.chill"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.chill.description"
+          }
+        }
+      }
+    }
+  }
+}

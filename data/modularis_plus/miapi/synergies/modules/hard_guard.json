@@ -1,0 +1,101 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/dual_socket"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/large"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/polearm/dualsocket"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/polearm/socket"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/slim"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/socket"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:guard/tool/socket"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_shelled"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "-0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_hard_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.hard_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hard_guard.description"
+          }
+        }
+      }
+    }
+  }
+}

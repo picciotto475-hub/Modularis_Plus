@@ -1,0 +1,75 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "vanillabackport"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_wanderer_s_spear",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.15",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "on_kill_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 1,
+          "duration": 100,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_wanderer_s_spear": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.wanderer_s_spear"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.wanderer_s_spear.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙎󶙯󶙭󶙡󶙤󶘧󶙳󶘠󶙓󶙴󶙲󶙩󶙤󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

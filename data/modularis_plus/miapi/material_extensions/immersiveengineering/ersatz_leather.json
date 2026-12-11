@@ -1,0 +1,191 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "key": "modularis:immersiveengineering/ersatz_leather",
+  "groups": [
+    "modularis_plus_refined"
+  ],
+  "modularis_plus_count_fabric": 1,
+  "modularis_plus_count_leather": 1,
+  "modularis_plus_count_refined": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_firm_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.firm_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.firm_grip.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_dancer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.dancer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dancer.description"
+          }
+        },
+        "modularis_plus_hush": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.hush"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hush.description"
+          }
+        },
+        "modularis_plus_tanned_hide": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.tanned_hide"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tanned_hide.description"
+          }
+        },
+        "modularis_plus_woven": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.woven"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.woven.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_craftsmanship": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.craftsmanship"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.craftsmanship.description"
+          }
+        },
+        "modularis_plus_fine_tooling": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.fine_tooling"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.fine_tooling.description"
+          }
+        },
+        "modularis_plus_overclocked": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.overclocked"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.overclocked.description"
+          }
+        },
+        "modularis_plus_pacifist": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.pacifist"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pacifist.description"
+          }
+        },
+        "modularis_plus_precision_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.precision_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.precision_hammer.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_precision": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.precision"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.precision.description"
+          }
+        },
+        "modularis_plus_sniper": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.sniper"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.sniper.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_wingsuit": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.wingsuit"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wingsuit.description"
+          }
+        }
+      }
+    }
+  }
+}

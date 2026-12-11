@@ -1,0 +1,60 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_dungeon_keeper",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:smite": "max([old_level],5)"
+      },
+      "on_kill_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 1,
+          "duration": 100,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_dungeon_keeper": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.dungeon_keeper"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.dungeon_keeper.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚧󶛒󶛁󶛖󶛅󶛗󶛁󶛒󶛄󶛅󶛎",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

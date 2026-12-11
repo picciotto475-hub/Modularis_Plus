@@ -1,0 +1,56 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_heavy"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.08*min(1,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy])))+0.07*min(1,max(0,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]))-1))+0.1*max(0,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]))-2)",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0-0.03*min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]))",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_dead_weight": {
+          "value": "min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.dead_weight"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dead_weight.description"
+          }
+        }
+      }
+    }
+  }
+}

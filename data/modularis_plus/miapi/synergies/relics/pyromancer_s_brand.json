@@ -1,0 +1,83 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "irons_spellbooks"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_pyromancer_s_brand",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:fire_spell_power",
+          "value": "0.3",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "on_attack_potion": [
+        {
+          "potion": "irons_spellbooks:immolate",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_pyromancer_s_brand": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.pyromancer_s_brand"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.pyromancer_s_brand.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚫󶛉󶛎󶛄󶛌󶛅󶛄󶚀󶚳󶛏󶛕󶛌",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

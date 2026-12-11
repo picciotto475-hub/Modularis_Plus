@@ -1,0 +1,71 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "advancednetherite"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_netherite_diamond_cleaver",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fire_proof": true,
+      "is_piglin_gold": true,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.4",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:looting": "max([old_level],3)"
+      },
+      "gui_stat": {
+        "modularis_plus_relic_netherite_diamond_cleaver": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.netherite_diamond_cleaver"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.netherite_diamond_cleaver.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜎󶜥󶜴󶜨󶜥󶜲󶜩󶜴󶜥󶛠󶜓󶜵󶜰󶜲󶜥󶜭󶜡󶜣󶜹",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

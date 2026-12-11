@@ -1,0 +1,74 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "reliquary"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_kraken_shell_aegis",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "minecraft:water_breathing",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:mining_fatigue",
+          "amplifier": 2,
+          "duration": 80,
+          "probability": 0.3,
+          "target_self": false
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_kraken_shell_aegis": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.kraken_shell_aegis"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.kraken_shell_aegis.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚫󶛒󶛁󶛋󶛅󶛎󶚇󶛓󶚀󶚧󶛒󶛉󶛐",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

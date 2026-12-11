@@ -1,0 +1,74 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "cataclysm"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_archery"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_scylla_s_stormbow",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis_plus:relic/chance_25 run summon minecraft:lightning_bolt ~ ~ ~"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        },
+        {
+          "command": [
+            "effect give @s cataclysm:wetness 5 0"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_scylla_s_stormbow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.scylla_s_stormbow"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.scylla_s_stormbow.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚴󶛈󶛕󶛎󶛄󶛅󶛒󶚀󶚳󶛉󶛒󶛅󶛎",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

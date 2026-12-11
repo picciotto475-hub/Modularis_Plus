@@ -1,0 +1,146 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "luminous_nether"
+  },
+  "key": "modularis:luminous_nether/torn_rag",
+  "groups": [
+    "modularis_plus_undead"
+  ],
+  "modularis_plus_count_fabric": 1,
+  "modularis_plus_count_undead": 1,
+  "properties": {
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_vampirism": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.vampirism"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.vampirism.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_deathless": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.deathless"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.deathless.description"
+          }
+        },
+        "modularis_plus_reaper_s_harvest": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_dancer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.dancer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dancer.description"
+          }
+        },
+        "modularis_plus_hush": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.hush"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hush.description"
+          }
+        },
+        "modularis_plus_woven": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.woven"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.woven.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_grave_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.grave_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.grave_grip.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_wither_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.wither_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wither_arrow.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_wingsuit": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.wingsuit"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wingsuit.description"
+          }
+        }
+      }
+    }
+  }
+}

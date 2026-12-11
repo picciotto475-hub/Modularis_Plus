@@ -1,0 +1,57 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_blazing"
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "module",
+            "module": "tm_archery:bow/handle/arrow_holder"
+          },
+          {
+            "type": "module",
+            "module": "tm_archery:bow/handle/normal"
+          },
+          {
+            "type": "module",
+            "module": "tm_archery:bow/handle/sniper"
+          },
+          {
+            "type": "module",
+            "module": "tm_archery:crossbow/stock/magazine"
+          },
+          {
+            "type": "module",
+            "module": "tm_archery:crossbow/stock/normal"
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:flame": "max([old_level],1*min(3,max(0,[collect.add.material.modularis_plus_count_blazing]-1)))"
+      }
+    }
+  }
+}

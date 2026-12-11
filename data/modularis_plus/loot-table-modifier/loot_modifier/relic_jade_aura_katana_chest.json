@@ -1,0 +1,24 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/jade_aura_katana_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "minecraft:chests/jungle_temple"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_voidbound"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_levitating"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_levitating"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_levitating"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_voidbound"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_voidbound"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.elytra_glide_efficiency",
+          "value": "10*min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_voidbound]+[collect.add.material.modularis_plus_count_levitating]))",
+          "operation": "+"
+        },
+        {
+          "attribute": "miapi:generic.elytra_turn_efficiency",
+          "value": "5*min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_voidbound]+[collect.add.material.modularis_plus_count_levitating]))",
+          "operation": "+"
+        }
+      ],
+      "durability": {
+        "operation": "**",
+        "value": "0-0.08*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_voidbound]+[collect.add.material.modularis_plus_count_levitating])))-0.07*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_voidbound]+[collect.add.material.modularis_plus_count_levitating]))-1))-0.1*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_voidbound]+[collect.add.material.modularis_plus_count_levitating]))-2)"
+      },
+      "gui_stat": {
+        "modularis_plus_void_drift": {
+          "value": "min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_voidbound]+[collect.add.material.modularis_plus_count_levitating]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.void_drift"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.void_drift.description"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "ars_nouveau"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_sourcestone_focus_rapier",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": "5",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "on_attack_potion": [
+        {
+          "potion": "ars_nouveau:hex",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "ars_nouveau:shielding",
+          "duration": 100,
+          "probability": 0.25
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_sourcestone_focus_rapier": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.sourcestone_focus_rapier"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.sourcestone_focus_rapier.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜓󶜯󶜵󶜲󶜣󶜥󶛠󶜆󶜯󶜣󶜵󶜳",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

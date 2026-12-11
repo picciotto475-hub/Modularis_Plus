@@ -1,0 +1,155 @@
+{
+  "key": "miapi:custom/nether_star",
+  "groups": [
+    "modularis_plus_astral",
+    "modularis_plus_mythic"
+  ],
+  "modularis_plus_count_astral": 1,
+  "modularis_plus_count_mythic": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_legacy": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.legacy"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.legacy.description"
+          }
+        },
+        "modularis_plus_legendary": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.legendary"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.legendary.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_titan_s_maul": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.titan_s_maul"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.titan_s_maul.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_slayer_s_triumph": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.slayer_s_triumph"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.slayer_s_triumph.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_weightless": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.weightless"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.weightless.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_endless_quiver": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.endless_quiver"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.endless_quiver.description"
+          }
+        },
+        "modularis_plus_starshot": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.starshot"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.starshot.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_star_compass": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.star_compass"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.star_compass.description"
+          }
+        },
+        "modularis_plus_tailwind": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.tailwind"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tailwind.description"
+          }
+        },
+        "modularis_plus_thermal_wings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.thermal_wings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.thermal_wings.description"
+          }
+        }
+      }
+    }
+  }
+}

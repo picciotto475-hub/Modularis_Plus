@@ -1,0 +1,184 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "key": "modularis:netherexp/phasmo_shard",
+  "groups": [
+    "modularis_plus_shadowed",
+    "modularis_plus_undead"
+  ],
+  "modularis_plus_count_crystal": 1,
+  "modularis_plus_count_shadowed": 1,
+  "modularis_plus_count_undead": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_ambush": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.ambush"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ambush.description"
+          }
+        },
+        "modularis_plus_crystal_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.crystal_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.crystal_edge.description"
+          }
+        },
+        "modularis_plus_faceted": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.faceted"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.faceted.description"
+          }
+        },
+        "modularis_plus_glass_cannon": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_cannon"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_cannon.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_vampirism": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.vampirism"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.vampirism.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_deathless": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.deathless"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.deathless.description"
+          }
+        },
+        "modularis_plus_reaper_s_harvest": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_phantom": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.phantom"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.phantom.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_arcane_focus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_focus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_focus.description"
+          }
+        },
+        "modularis_plus_grave_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.grave_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.grave_grip.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_shade_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.shade_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shade_arrow.description"
+          }
+        },
+        "modularis_plus_wither_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.wither_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wither_arrow.description"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "born_in_chaos_v1"
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "mod_loaded",
+            "mod": "irons_spellbooks"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "enigmaticlegacyplus"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "adastraplanets"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "galosphere"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "the_beyond"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "orevolution"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "immersiveengineering"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "oreganized"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "caverns_and_chasms"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "silentgems"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "aether"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "aether_treasure_reforging"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "ars_nouveau"
+          }
+        ]
+      }
+    ]
+  },
+  "key": "modularis:born_in_chaos_v1/seedof_chaos",
+  "properties": {
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_twilight_pact": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.twilight_pact"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.twilight_pact.description"
+          }
+        }
+      }
+    }
+  }
+}

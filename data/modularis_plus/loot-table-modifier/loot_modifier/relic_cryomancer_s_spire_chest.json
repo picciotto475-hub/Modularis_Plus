@@ -1,0 +1,25 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/cryomancer_s_spire_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "irons_spellbooks:chests/ice_spider_den/spawner_reward",
+      "irons_spellbooks:chests/mountain_tower/mountain_tower"
+    ]
+  }
+}

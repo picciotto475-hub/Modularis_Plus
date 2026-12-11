@@ -1,0 +1,116 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_shelled"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_aquatic"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_aquatic"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_aquatic"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_shelled"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_shelled"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0.05*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_shelled]+[collect.add.material.modularis_plus_count_aquatic])))+0.05*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_shelled]+[collect.add.material.modularis_plus_count_aquatic]))-1))+0.08*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_shelled]+[collect.add.material.modularis_plus_count_aquatic]))-2)",
+          "operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0-0.04*min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_shelled]+[collect.add.material.modularis_plus_count_aquatic]))",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_tide_guard": {
+          "value": "min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_shelled]+[collect.add.material.modularis_plus_count_aquatic]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.tide_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tide_guard.description"
+          }
+        }
+      }
+    }
+  }
+}

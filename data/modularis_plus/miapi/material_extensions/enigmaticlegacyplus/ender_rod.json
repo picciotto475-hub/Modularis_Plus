@@ -1,0 +1,114 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "enigmaticlegacyplus"
+  },
+  "key": "modularis:enigmaticlegacyplus/ender_rod",
+  "groups": [
+    "modularis_plus_ender"
+  ],
+  "modularis_plus_count_ender": 1,
+  "modularis_plus_count_rod": 1,
+  "properties": {
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_shulker_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.shulker_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shulker_guard.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_far_reach": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.far_reach"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.far_reach.description"
+          }
+        },
+        "modularis_plus_pike": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pike"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pike.description"
+          }
+        },
+        "modularis_plus_pixie": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pixie"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pixie.description"
+          }
+        },
+        "modularis_plus_rift_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_knuckles.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_rift_shot": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_shot"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_shot.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_ender_glide": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.ender_glide"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ender_glide.description"
+          }
+        }
+      }
+    }
+  }
+}

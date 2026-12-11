@@ -1,0 +1,98 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "deeperdarker"
+  },
+  "key": "modularis:deeperdarker/sculk_bone",
+  "groups": [
+    "modularis_plus_sculk"
+  ],
+  "modularis_plus_count_bone": 1,
+  "modularis_plus_count_sculk": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_pierce": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.pierce"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pierce.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_echo_strike": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.echo_strike"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.echo_strike.description"
+          }
+        },
+        "modularis_plus_hunter_s_mark": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.hunter_s_mark"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hunter_s_mark.description"
+          }
+        },
+        "modularis_plus_ossuary": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.ossuary"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ossuary.description"
+          }
+        },
+        "modularis_plus_silent_dark": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.silent_dark"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.silent_dark.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_taut_draw": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.taut_draw"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.taut_draw.description"
+          }
+        }
+      }
+    }
+  }
+}

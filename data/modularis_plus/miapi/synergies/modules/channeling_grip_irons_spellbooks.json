@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/handle"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handle/polearm"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handle/sword"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handle/tool"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handle/twin"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_arcane"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": "0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

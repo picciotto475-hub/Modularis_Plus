@@ -1,0 +1,2 @@
+scoreboard objectives add mp_ability dummy
+scoreboard objectives remove mp_ability_call_lightning

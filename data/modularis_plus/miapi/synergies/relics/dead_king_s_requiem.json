@@ -1,0 +1,91 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "irons_spellbooks"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_dead_king_s_requiem",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:blood_spell_power",
+          "value": "0.3",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "on_attack_potion": [
+        {
+          "potion": "irons_spellbooks:rend",
+          "amplifier": 1,
+          "duration": 100,
+          "probability": 0.3,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "on_kill_potion": [
+        {
+          "potion": "irons_spellbooks:vigor",
+          "amplifier": 1,
+          "duration": 600,
+          "probability": 1.0
+        },
+        {
+          "potion": "minecraft:instant_health",
+          "amplifier": 1,
+          "duration": 1,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_dead_king_s_requiem": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.dead_king_s_requiem"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.dead_king_s_requiem.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜃󶜲󶜩󶜭󶜳󶜯󶜮󶛠󶜈󶜡󶜲󶜶󶜥󶜳󶜴",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

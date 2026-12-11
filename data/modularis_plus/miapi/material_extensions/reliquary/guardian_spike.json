@@ -1,0 +1,248 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/guardian_spike",
+  "groups": [
+    "modularis_plus_aquatic",
+    "modularis_plus_thorned"
+  ],
+  "modularis_plus_count_aquatic": 1,
+  "modularis_plus_count_bone": 1,
+  "modularis_plus_count_thorned": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_pierce": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.pierce"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pierce.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_barbed": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.barbed"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.barbed.description"
+          }
+        },
+        "modularis_plus_envenom": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.envenom"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.envenom.description"
+          }
+        },
+        "modularis_plus_hunter_s_mark": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.hunter_s_mark"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hunter_s_mark.description"
+          }
+        },
+        "modularis_plus_ossuary": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.ossuary"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ossuary.description"
+          }
+        },
+        "modularis_plus_serrated": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.serrated"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.serrated.description"
+          }
+        },
+        "modularis_plus_static_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.static_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.static_current.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_iron_maiden": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.iron_maiden"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.iron_maiden.description"
+          }
+        },
+        "modularis_plus_retaliation": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.retaliation"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.retaliation.description"
+          }
+        },
+        "modularis_plus_spiked_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.spiked_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.spiked_knuckles.description"
+          }
+        },
+        "modularis_plus_tide_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.tide_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tide_guard.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_deep_breath": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.deep_breath"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.deep_breath.description"
+          }
+        },
+        "modularis_plus_ocean_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.ocean_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ocean_current.description"
+          }
+        },
+        "modularis_plus_tideborn": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.tideborn"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tideborn.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_tide_piercer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.tide_piercer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tide_piercer.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_taut_draw": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.taut_draw"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.taut_draw.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_ability": {
+      "gui_stat": {
+        "modularis_plus_riptide": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.riptide"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.riptide.description"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "or",
+                      "conditions": [
+                        {
+                          "type": "material_group",
+                          "material_group": "fabric"
+                        },
+                        {
+                          "type": "material_group",
+                          "material_group": "wool"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_levitating"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_levitating"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_levitating"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "material_group",
+                            "material_group": "fabric"
+                          },
+                          {
+                            "type": "material_group",
+                            "material_group": "wool"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "or",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "fabric"
+                    },
+                    {
+                      "type": "material_group",
+                      "material_group": "wool"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.elytra_turn_efficiency",
+          "value": "10*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]+[collect.add.material.modularis_plus_count_levitating])))+10*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]+[collect.add.material.modularis_plus_count_levitating]))-1))+15*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]+[collect.add.material.modularis_plus_count_levitating]))-2)",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "0-0.05*min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]+[collect.add.material.modularis_plus_count_levitating]))",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_sky_dancer": {
+          "value": "min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]+[collect.add.material.modularis_plus_count_levitating]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.sky_dancer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.sky_dancer.description"
+          }
+        }
+      }
+    }
+  }
+}

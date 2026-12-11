@@ -1,0 +1,112 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_cursed"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_undead"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_undead"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_undead"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_cursed"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_cursed"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0-0.05*min(3,max(0,[collect.add.material.modularis_plus_count_cursed]+[collect.add.material.modularis_plus_count_undead]-2))",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_necromancy": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_cursed]+[collect.add.material.modularis_plus_count_undead]-2))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.necromancy"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.necromancy.description"
+          }
+        }
+      }
+    }
+  }
+}

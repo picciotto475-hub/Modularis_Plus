@@ -1,0 +1,782 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_venomous"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_thorned"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_thorned"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_thorned"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_venomous"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_venomous"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "other_module",
+            "condition": {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_venomous"
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "material_group",
+                            "material_group": "modularis_plus_venomous"
+                          },
+                          {
+                            "type": "child",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_venomous"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "or",
+                                    "conditions": [
+                                      {
+                                        "type": "material_group",
+                                        "material_group": "modularis_plus_venomous"
+                                      },
+                                      {
+                                        "type": "child",
+                                        "condition": {
+                                          "type": "material_group",
+                                          "material_group": "modularis_plus_venomous"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/cross"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/round"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/socket"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/spike"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_venomous"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_venomous"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/cross"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/round"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/socket"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/spike"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_venomous"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_venomous"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_venomous"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_venomous"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/large/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/conduit"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/end_crystal"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_eye"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_pearl"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/nether_star"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/small/gemstone"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_venomous"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_venomous"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/large/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/conduit"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/end_crystal"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_eye"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_pearl"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/nether_star"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/small/gemstone"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_venomous"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_venomous"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_venomous"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_venomous"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "other_module",
+            "condition": {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_thorned"
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "material_group",
+                            "material_group": "modularis_plus_thorned"
+                          },
+                          {
+                            "type": "child",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_thorned"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "or",
+                                    "conditions": [
+                                      {
+                                        "type": "material_group",
+                                        "material_group": "modularis_plus_thorned"
+                                      },
+                                      {
+                                        "type": "child",
+                                        "condition": {
+                                          "type": "material_group",
+                                          "material_group": "modularis_plus_thorned"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/cross"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/round"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/socket"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/spike"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_thorned"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_thorned"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/cross"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/round"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/socket"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/spike"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_thorned"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_thorned"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_thorned"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_thorned"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/large/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/conduit"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/end_crystal"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_eye"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_pearl"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/nether_star"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/small/gemstone"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_thorned"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_thorned"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/large/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/conduit"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/end_crystal"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_eye"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_pearl"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/nether_star"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/small/gemstone"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_thorned"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_thorned"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_thorned"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_thorned"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:poison",
+          "amplifier": 1,
+          "duration": "60*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2)))+20*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2))-1))+20*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2))-2)",
+          "target_self": false,
+          "probability": "0.2*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2)))+0.15*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2))-1))+0.15*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2))-2)",
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:poison",
+          "duration": 60,
+          "probability": "0.1*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2)))+0.05*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2))-1))+0.05*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_venomous]+[collect.add.material.modularis_plus_count_thorned]-2))-2)",
+          "equipment_slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

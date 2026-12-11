@@ -1,0 +1,99 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "endrem"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "endrem",
+        "mythicupgrades",
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_sword",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handle/sword",
+                  "data": {
+                    "miapi:material": "miapi:wood/wood",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "two_handed_handle",
+                        "normal_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_witch_s_hexblade"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "guard": {
+                      "key": "tm_arsenal:guard/socket",
+                      "data": {
+                        "miapi:material": "modularis:mythicupgrades/necoium_ingot"
+                      },
+                      "child": {
+                        "blade": {
+                          "key": "tm_arsenal:blade/normal",
+                          "data": {
+                            "miapi:material": "modularis:mythicupgrades/necoium_ingot"
+                          }
+                        },
+                        "socket_medium": {
+                          "key": "tm_arsenal:gem/medium/gemstone",
+                          "data": {
+                            "miapi:material": "modularis:endrem/cursed_eye"
+                          }
+                        }
+                      }
+                    },
+                    "pommel": {
+                      "key": "tm_arsenal:pommel/round",
+                      "data": {
+                        "miapi:material": "miapi:wood/wood"
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶚷󶛉󶛔󶛃󶛈󶚇󶛓󶚀󶚨󶛅󶛘󶛂󶛌󶛁󶛄󶛅\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "epic"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

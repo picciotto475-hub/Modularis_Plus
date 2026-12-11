@@ -1,0 +1,97 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/base"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/heater/plate"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/reinforce"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/rim"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/round/plate"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/spike"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/tower/plate"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_lightweight"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_nimble_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.nimble_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.nimble_guard.description"
+          }
+        }
+      }
+    }
+  }
+}

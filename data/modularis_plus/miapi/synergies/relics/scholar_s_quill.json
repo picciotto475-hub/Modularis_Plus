@@ -1,0 +1,53 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_scholar_s_quill",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "luminious_learning": "3.75",
+      "fake_enchants": {
+        "minecraft:mending": "max([old_level],1)"
+      },
+      "gui_stat": {
+        "modularis_plus_relic_scholar_s_quill": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.scholar_s_quill"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.scholar_s_quill.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙌󶙯󶙳󶙴󶘠󶙋󶙮󶙯󶙷󶙬󶙥󶙤󶙧󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

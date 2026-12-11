@@ -1,0 +1,79 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/spear"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/trident"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/scythe"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_undead"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_kill_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 1,
+          "duration": 100,
+          "probability": 1.0
+        },
+        {
+          "potion": "minecraft:hunger",
+          "amplifier": 1,
+          "duration": 100,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_reaper_s_harvest": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest.description"
+          }
+        }
+      }
+    }
+  }
+}

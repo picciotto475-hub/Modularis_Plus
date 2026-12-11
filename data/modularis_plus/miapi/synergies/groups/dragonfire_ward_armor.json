@@ -1,0 +1,114 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_draconic"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_blazing"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_blazing"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_blazing"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_draconic"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_draconic"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:fire_protection": "max([old_level],1*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_blazing])))+1*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_blazing]))-1))+2*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_blazing]))-2))"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0-0.05*min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_blazing]))",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_dragonfire_ward": {
+          "value": "min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_blazing]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.dragonfire_ward"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dragonfire_ward.description"
+          }
+        }
+      }
+    }
+  }
+}

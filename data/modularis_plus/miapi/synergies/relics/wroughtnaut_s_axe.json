@@ -1,0 +1,81 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "mowziesmobs"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_wroughtnaut_s_axe",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.6",
+          "operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "1",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "on_attack_potion": [
+        {
+          "potion": "mowziesmobs:fragility",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_wroughtnaut_s_axe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.wroughtnaut_s_axe"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.wroughtnaut_s_axe.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜗󶜲󶜯󶜵󶜧󶜨󶜴󶛠󶜆󶜵󶜲󶜹",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/wilden_hunter_s_horn_spear_mob"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "ars_nouveau:entities/wilden_hunter",
+      "ars_nouveau:entities/wilden_stalker",
+      "ars_nouveau:entities/wilden_guardian"
+    ]
+  }
+}

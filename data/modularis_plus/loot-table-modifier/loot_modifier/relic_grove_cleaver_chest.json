@@ -1,0 +1,25 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/grove_cleaver_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "minecraft:chests/woodland_mansion",
+      "minecraft:chests/village/village_weaponsmith"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/gauntlets"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/katar"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/knuckles"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/tonfa"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_thorned"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],3)"
+      },
+      "durability": {
+        "operation": "**",
+        "value": "-0.2"
+      },
+      "gui_stat": {
+        "modularis_plus_spiked_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.spiked_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.spiked_knuckles.description"
+          }
+        }
+      }
+    }
+  }
+}

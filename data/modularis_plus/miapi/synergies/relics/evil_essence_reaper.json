@@ -1,0 +1,82 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "enigmaticlegacyplus"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_evil_essence_reaper",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_kill_potion": [
+        {
+          "potion": "enigmaticlegacyplus:blood_chalice",
+          "duration": 200,
+          "probability": 1.0
+        }
+      ],
+      "entity_damage": {
+        "modularis_plus:relic_end_nether": {
+          "entities": [
+            "minecraft:enderman",
+            "minecraft:endermite",
+            "minecraft:shulker",
+            "minecraft:blaze",
+            "minecraft:ghast",
+            "minecraft:piglin",
+            "minecraft:piglin_brute",
+            "minecraft:hoglin",
+            "minecraft:wither_skeleton",
+            "minecraft:magma_cube"
+          ],
+          "strength": "8"
+        }
+      },
+      "gui_stat": {
+        "modularis_plus_relic_evil_essence_reaper": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.evil_essence_reaper"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.evil_essence_reaper.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚢󶛌󶛏󶛏󶛄󶚀󶚣󶛈󶛁󶛌󶛉󶛃󶛅",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

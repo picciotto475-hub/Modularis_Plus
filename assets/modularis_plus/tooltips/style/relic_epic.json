@@ -1,0 +1,12 @@
+{
+  "panel": "modularis_plus:epic",
+  "frame": "modularis_plus:epic",
+  "slot": "modularis_plus:epic",
+  "icon": "modularis_plus:epic",
+  "effects": [
+    "modularis_plus:epic_rim",
+    "modularis_plus:epic_shimmer",
+    "modularis_plus:epic_twilight_petal",
+    "modularis_plus:epic_twilight_star"
+  ]
+}

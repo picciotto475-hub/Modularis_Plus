@@ -1,0 +1,95 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/hats/crown"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/socket/helmet"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_blessed"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "duration": 80,
+          "probability": 0.15
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-0.1",
+          "operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_halo": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.halo"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.halo.description"
+          }
+        }
+      }
+    }
+  }
+}

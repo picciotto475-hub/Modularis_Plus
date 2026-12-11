@@ -1,0 +1,107 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_precious"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_malleable"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_malleable"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_malleable"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_precious"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_precious"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "durability": {
+        "operation": "**",
+        "value": "0-0.1*min(3,max(0,[collect.add.material.modularis_plus_count_precious]+[collect.add.material.modularis_plus_count_malleable]-2))"
+      },
+      "gui_stat": {
+        "modularis_plus_golden_touch": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_precious]+[collect.add.material.modularis_plus_count_malleable]-2))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.golden_touch"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.golden_touch.description"
+          }
+        }
+      }
+    }
+  }
+}

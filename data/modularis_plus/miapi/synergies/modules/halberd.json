@@ -1,0 +1,80 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/spear"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/trident"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/scythe"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_heavy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.4",
+          "operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "-0.3",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_halberd": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.halberd"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.halberd.description"
+          }
+        }
+      }
+    }
+  }
+}

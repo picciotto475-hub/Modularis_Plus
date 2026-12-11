@@ -1,0 +1,146 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_heavy"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "metal"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "metal"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "metal"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_heavy"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_heavy"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0.15*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal])))+0.15*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-1))+0.3*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-2)",
+          "operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": "0.1*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal])))+0.1*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-1))+0.2*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-2)",
+          "operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.1*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal])))+0.15*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-1))+0.25*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-2)",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0-0.1*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal])))-0.1*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-1))-0.15*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-2)",
+          "operation": "*",
+          "target_operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0-0.15*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal])))-0.15*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-1))-0.2*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))-2)",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_fortress": {
+          "value": "min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_heavy]+[collect.add.material.modularis_plus_count_metal]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.fortress"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.fortress.description"
+          }
+        }
+      },
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      },
+      "glint_settings": {
+        "is_item": true,
+        "should_render_glint": true,
+        "speed": 1.0,
+        "rainbow_speed": 1.0,
+        "strength": 1.0,
+        "colors": [
+          -1057008299,
+          -1056964609
+        ]
+      }
+    }
+  }
+}

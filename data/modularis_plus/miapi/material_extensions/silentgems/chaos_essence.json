@@ -1,0 +1,281 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/chaos_essence",
+  "groups": [
+    "modularis_plus_arcane",
+    "modularis_plus_cursed",
+    "modularis_plus_explosive"
+  ],
+  "modularis_plus_count_arcane": 1,
+  "modularis_plus_count_cursed": 1,
+  "modularis_plus_count_explosive": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_blast_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.blast_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.blast_hammer.description"
+          }
+        },
+        "modularis_plus_blood_oath": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.blood_oath"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.blood_oath.description"
+          }
+        },
+        "modularis_plus_burnout": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.burnout"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.burnout.description"
+          }
+        },
+        "modularis_plus_volatile": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.volatile"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.volatile.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_hex_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.hex_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hex_hammer.description"
+          }
+        },
+        "modularis_plus_hexed_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.hexed_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hexed_grip.description"
+          }
+        },
+        "modularis_plus_malediction": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.malediction"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.malediction.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_twilight_pact": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.twilight_pact"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.twilight_pact.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_blast_mining": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.blast_mining"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.blast_mining.description"
+          }
+        },
+        "modularis_plus_demolisher": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.demolisher"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.demolisher.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_arcane_flow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_flow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_flow.description"
+          }
+        },
+        "modularis_plus_arcane_focus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_focus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_focus.description"
+          }
+        },
+        "modularis_plus_channeling_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.channeling_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.channeling_grip.description"
+          }
+        },
+        "modularis_plus_forbidden_arts": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.forbidden_arts"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.forbidden_arts.description"
+          }
+        },
+        "modularis_plus_mana_core": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.mana_core"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.mana_core.description"
+          }
+        },
+        "modularis_plus_spellfist": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.spellfist"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.spellfist.description"
+          }
+        },
+        "modularis_plus_wildfire": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.wildfire"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wildfire.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_arcane_bow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_bow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_bow.description"
+          }
+        },
+        "modularis_plus_burst": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.burst"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.burst.description"
+          }
+        },
+        "modularis_plus_hex_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.hex_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hex_arrow.description"
+          }
+        }
+      }
+    }
+  }
+}

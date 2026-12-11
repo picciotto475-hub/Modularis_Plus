@@ -1,0 +1,79 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "orevolution"
+  },
+  "key": "modularis:orevolution/cassiterite",
+  "groups": [
+    "modularis_plus_raw",
+    "modularis_plus_malleable"
+  ],
+  "modularis_plus_count_malleable": 1,
+  "modularis_plus_count_raw": 1,
+  "properties": {
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_blast_mining": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.blast_mining"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.blast_mining.description"
+          }
+        },
+        "modularis_plus_earthshaker": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.earthshaker"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.earthshaker.description"
+          }
+        },
+        "modularis_plus_golden_touch": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.golden_touch"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.golden_touch.description"
+          }
+        },
+        "modularis_plus_rough_hewn": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.rough_hewn"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rough_hewn.description"
+          }
+        },
+        "modularis_plus_workable": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.workable"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.workable.description"
+          }
+        }
+      }
+    }
+  }
+}

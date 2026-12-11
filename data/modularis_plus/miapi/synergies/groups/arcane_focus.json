@@ -1,0 +1,107 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_arcane"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "crystal"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "crystal"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "crystal"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_arcane"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_arcane"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "durability": {
+        "operation": "**",
+        "value": "0-0.1*min(3,max(0,[collect.add.material.modularis_plus_count_arcane]+[collect.add.material.modularis_plus_count_crystal]-2))"
+      },
+      "gui_stat": {
+        "modularis_plus_arcane_focus": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_arcane]+[collect.add.material.modularis_plus_count_crystal]-2))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_focus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_focus.description"
+          }
+        }
+      }
+    }
+  }
+}

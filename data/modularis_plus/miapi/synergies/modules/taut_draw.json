@@ -1,0 +1,101 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/long"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/recurve"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/short"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/arrow_holder"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/sniper"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/string/netherite"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/string/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/string/sinew"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "bone"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "projectile_damage": {
+        "operation": "+",
+        "value": "10"
+      },
+      "draw_time": {
+        "operation": "*",
+        "value": "0.1"
+      },
+      "gui_stat": {
+        "modularis_plus_taut_draw": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.taut_draw"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.taut_draw.description"
+          }
+        }
+      }
+    }
+  }
+}

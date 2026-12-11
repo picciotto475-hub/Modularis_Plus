@@ -1,0 +1,146 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_ender"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_lightweight"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_lightweight"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_lightweight"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_ender"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_ender"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.scale",
+          "value": "0-0.15*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2)))-0.1*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))-1))-0.15*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))-2)",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.05*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2)))+0.05*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))-1))+0.1*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))-2)",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "0-0.1*min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "0-0.3*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2)))-0.3*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))-1))-0.4*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))-2)",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_pixie": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_ender]+[collect.add.material.modularis_plus_count_lightweight]-2))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pixie"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pixie.description"
+          }
+        }
+      },
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      },
+      "glint_settings": {
+        "is_item": true,
+        "should_render_glint": true,
+        "speed": 1.0,
+        "rainbow_speed": 1.0,
+        "strength": 1.0,
+        "colors": [
+          -1068149249,
+          -1056964609
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "fangs_n_claws"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_armory"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_owlbear_fur_mantle",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-1.0",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "fangs_n_claws:bleeding",
+          "duration": 80,
+          "probability": 0.25,
+          "target_self": false
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_owlbear_fur_mantle": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.owlbear_fur_mantle"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.owlbear_fur_mantle.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙏󶙷󶙬󶙢󶙥󶙡󶙲󶘠󶙈󶙩󶙤󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

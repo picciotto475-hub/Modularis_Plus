@@ -1,0 +1,29 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/nivalum_frost_katana_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "adastraplanets:chests/abandoned_camp/europa",
+      "adastraplanets:chests/abandoned_camp/europa_crates",
+      "adastraplanets:chests/abandoned_camp/enceladus",
+      "adastraplanets:chests/abandoned_camp/enceladus_crates",
+      "adastraplanets:chests/abandoned_camp/triton",
+      "adastraplanets:chests/abandoned_camp/triton_crates"
+    ]
+  }
+}

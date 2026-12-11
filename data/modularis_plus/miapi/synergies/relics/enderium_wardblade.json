@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "immersiveores"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_enderium_wardblade",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:relic_ender_restoration",
+          "type": "miapi:command",
+          "priority": 6,
+          "data": {
+            "command": [
+              "execute store result score @s mp_relic run return 5"
+            ],
+            "min_hold": 10,
+            "cooldown": 500
+          }
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_enderium_wardblade": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.enderium_wardblade"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.enderium_wardblade.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚥󶛎󶛄󶛅󶛒󶚀󶚲󶛅󶛓󶛔󶛏󶛒󶛁󶛔󶛉󶛏󶛎",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

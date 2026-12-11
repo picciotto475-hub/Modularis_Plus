@@ -1,0 +1,82 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/large/gemstone"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/medium/conduit"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/medium/end_crystal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/medium/ender_eye"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/medium/ender_pearl"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/medium/gemstone"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/medium/nether_star"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:gem/small/gemstone"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_arcane"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+          "value": "0.5",
+          "operation": "+"
+        }
+      ]
+    }
+  }
+}

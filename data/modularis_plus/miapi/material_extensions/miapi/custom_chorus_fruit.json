@@ -1,0 +1,159 @@
+{
+  "key": "miapi:custom/chorus_fruit",
+  "groups": [
+    "modularis_plus_ender",
+    "modularis_plus_verdant"
+  ],
+  "modularis_plus_count_ender": 1,
+  "modularis_plus_count_verdant": 1,
+  "properties": {
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_shulker_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.shulker_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shulker_guard.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_overgrowth": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.overgrowth"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.overgrowth.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_far_reach": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.far_reach"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.far_reach.description"
+          }
+        },
+        "modularis_plus_ocean_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.ocean_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ocean_current.description"
+          }
+        },
+        "modularis_plus_pixie": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pixie"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pixie.description"
+          }
+        },
+        "modularis_plus_rift_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_knuckles.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_lumberjack": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.lumberjack"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.lumberjack.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_rift_shot": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_shot"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_shot.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_ability": {
+      "gui_stat": {
+        "modularis_plus_harvest_scythe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.harvest_scythe"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.harvest_scythe.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_ender_glide": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.ender_glide"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ender_glide.description"
+          }
+        }
+      }
+    }
+  }
+}

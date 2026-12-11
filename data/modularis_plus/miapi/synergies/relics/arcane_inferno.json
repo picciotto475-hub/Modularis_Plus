@@ -1,0 +1,88 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "cataclysm"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "irons_spellbooks"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_arcane_inferno",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:fire_spell_power",
+          "value": "0.4",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "on_attack_potion": [
+        {
+          "potion": "cataclysm:blazing_brand",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "on_kill_explosion": {
+        "strength": 1.5,
+        "chance": 1,
+        "destroyBlocks": false,
+        "entityStrength": 5,
+        "entityMaxDamage": 8,
+        "entityRadius": 3
+      },
+      "gui_stat": {
+        "modularis_plus_relic_arcane_inferno": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.arcane_inferno"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.arcane_inferno.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜁󶜲󶜣󶜡󶜮󶜥󶛠󶜆󶜬󶜡󶜭󶜥󶜳",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

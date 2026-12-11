@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "unusualend"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tm_arsenal",
+        "unusualend"
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "unusualend:chests/gloopy_altar"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.01
+    }
+  ],
+  "table": "modularis_plus:relics/always/enderblob_queen_s_gloop_hammer"
+}

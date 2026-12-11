@@ -1,0 +1,96 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/spear"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handle/polearm"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_aquatic"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:riptide",
+          "type": "miapi:riptide",
+          "priority": 5,
+          "data": {
+            "needsWater": true,
+            "allowLava": false,
+            "needRiptideEnchant": false,
+            "riptideStrength": 3
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "-0.15",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_riptide": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.riptide"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.riptide.description"
+          }
+        }
+      },
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      },
+      "glint_settings": {
+        "is_item": true,
+        "should_render_glint": true,
+        "speed": 1.0,
+        "rainbow_speed": 1.0,
+        "strength": 1.0,
+        "colors": [
+          -1062557184,
+          -1056964609
+        ]
+      }
+    }
+  }
+}

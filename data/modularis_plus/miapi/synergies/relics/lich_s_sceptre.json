@@ -1,0 +1,83 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "twilightforest"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_lich_s_sceptre",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:instant_damage",
+          "amplifier": 1,
+          "duration": 1,
+          "probability": 0.2,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:glowing",
+          "duration": 100,
+          "probability": 0.2,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:absorption",
+          "amplifier": 1,
+          "duration": 120,
+          "probability": 0.25
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_lich_s_sceptre": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.lich_s_sceptre"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.lich_s_sceptre.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚬󶛉󶛃󶛈󶚀󶚢󶛏󶛌󶛔",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_grove_cleaver",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "entity_damage": {
+        "modularis_plus:relic_illagers": {
+          "entities": [
+            "minecraft:pillager",
+            "minecraft:vindicator",
+            "minecraft:evoker",
+            "minecraft:illusioner",
+            "minecraft:ravager",
+            "minecraft:witch",
+            "minecraft:vex"
+          ],
+          "strength": "8"
+        }
+      },
+      "on_kill_potion": [
+        {
+          "potion": "minecraft:hero_of_the_village",
+          "duration": 1200,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_grove_cleaver": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.grove_cleaver"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.grove_cleaver.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙗󶙯󶙯󶙤󶙬󶙡󶙮󶙤󶘠󶙊󶙵󶙳󶙴󶙩󶙣󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

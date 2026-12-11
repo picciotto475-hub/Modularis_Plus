@@ -1,0 +1,76 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "archaion"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_last_of_deepslate_s_breaker",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "archaion:armor_break",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "1.0",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_last_of_deepslate_s_breaker": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.last_of_deepslate_s_breaker"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.last_of_deepslate_s_breaker.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜄󶜥󶜥󶜰󶜳󶜬󶜡󶜴󶜥󶛠󶜂󶜲󶜥󶜡󶜫󶜥󶜲",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

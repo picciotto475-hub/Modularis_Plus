@@ -1,0 +1,47 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "bone"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "durability": {
+        "operation": "**",
+        "value": "0-0.1*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_bone]-1)))-0.05*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_bone]-1))-1))-0.05*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_bone]-1))-2)"
+      },
+      "gui_stat": {
+        "modularis_plus_ossuary": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_bone]-1))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.ossuary"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ossuary.description"
+          }
+        }
+      }
+    }
+  }
+}

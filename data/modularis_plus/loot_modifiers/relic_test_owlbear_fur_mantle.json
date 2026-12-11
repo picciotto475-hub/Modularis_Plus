@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "fangs_n_claws"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_armory"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "fangs_n_claws",
+        "tm_armory"
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "modularis_plus:relics/test/owlbear_fur_mantle"
+    }
+  ],
+  "table": "modularis_plus:relics/always/owlbear_fur_mantle"
+}

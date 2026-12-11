@@ -1,0 +1,74 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "reliquary"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "reliquary",
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_knuckles",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handheld/handle",
+                  "data": {
+                    "miapi:material": "modularis:reliquary/infernal_claw",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "normal_handle",
+                        "handheld_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_infernal_claw_knuckles"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "0": {
+                      "key": "tm_arsenal:handheld/knuckles",
+                      "data": {
+                        "miapi:material": "modularis:reliquary/infernal_claw"
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶙉󶙮󶙦󶙥󶙲󶙮󶙡󶙬󶘠󶙃󶙬󶙡󶙷󶘠󶙋󶙮󶙵󶙣󶙫󶙬󶙥󶙳\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "rare"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

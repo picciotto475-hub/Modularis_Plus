@@ -1,0 +1,88 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_armory"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "cataclysm",
+        "tm_armory"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_chestplate",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_armory:armor/chestplate",
+                  "child": {
+                    "chest_front": {
+                      "key": "tm_armory:armor/default/front_chest",
+                      "data": {
+                        "miapi:material": "modularis:cataclysm/witherite"
+                      }
+                    },
+                    "chest_back": {
+                      "key": "tm_armory:armor/default/back_chest",
+                      "data": {
+                        "miapi:material": "modularis:cataclysm/witherite"
+                      }
+                    },
+                    "arm_left": {
+                      "key": "tm_armory:armor/default/arm_left",
+                      "data": {
+                        "miapi:material": "modularis:cataclysm/black_steel"
+                      }
+                    },
+                    "arm_right": {
+                      "key": "tm_armory:armor/default/arm_right",
+                      "data": {
+                        "miapi:material": "modularis:cataclysm/black_steel"
+                      }
+                    }
+                  },
+                  "data": {
+                    "miapi:properties": {
+                      "module_tag": [
+                        "underarmor",
+                        "underchest",
+                        "modularis_plus_relic_harbinger_s_core"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶚨󶛁󶛒󶛂󶛉󶛎󶛇󶛅󶛒󶚇󶛓󶚀󶚣󶛏󶛒󶛅\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "epic"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

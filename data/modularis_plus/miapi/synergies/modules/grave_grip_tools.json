@@ -1,0 +1,62 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/gauntlets"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/katar"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/knuckles"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/tonfa"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_undead"
+            }
+          ]
+        }
+      },
+      {
+        "type": "module",
+        "module": "tm_arsenal:handle/tool"
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:efficiency": "max([old_level],4)"
+      }
+    }
+  }
+}

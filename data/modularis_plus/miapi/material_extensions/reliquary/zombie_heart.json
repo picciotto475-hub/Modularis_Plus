@@ -1,0 +1,171 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/zombie_heart",
+  "groups": [
+    "modularis_plus_undead",
+    "modularis_plus_sanguine"
+  ],
+  "modularis_plus_count_sanguine": 1,
+  "modularis_plus_count_undead": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_bloodknuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.bloodknuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bloodknuckles.description"
+          }
+        },
+        "modularis_plus_last_stand": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.last_stand"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.last_stand.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_bloodletting": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.bloodletting"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bloodletting.description"
+          }
+        },
+        "modularis_plus_bloodthirst": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.bloodthirst"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bloodthirst.description"
+          }
+        },
+        "modularis_plus_vampirism": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.vampirism"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.vampirism.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_blood_bond": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.blood_bond"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.blood_bond.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_bloodlust": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.bloodlust"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bloodlust.description"
+          }
+        },
+        "modularis_plus_deathless": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.deathless"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.deathless.description"
+          }
+        },
+        "modularis_plus_reaper_s_harvest": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.reaper_s_harvest.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_grave_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.grave_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.grave_grip.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_wither_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.wither_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wither_arrow.description"
+          }
+        }
+      }
+    }
+  }
+}

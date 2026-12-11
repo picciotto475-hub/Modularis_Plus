@@ -1,0 +1,54 @@
+{
+  "load_condition": {
+    "type": "not",
+    "condition": {
+      "type": "or",
+      "conditions": [
+        {
+          "type": "mod_loaded",
+          "mod": "irons_spellbooks"
+        },
+        {
+          "type": "mod_loaded",
+          "mod": "ars_nouveau"
+        }
+      ]
+    }
+  },
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_arcane"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "(5*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_arcane]-1)))+5*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_arcane]-1))-1))+8*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_arcane]-1))-2))*0.005",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

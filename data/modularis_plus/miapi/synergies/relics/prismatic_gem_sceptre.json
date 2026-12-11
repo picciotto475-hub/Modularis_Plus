@@ -1,0 +1,73 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "silentgems"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_prismatic_gem_sceptre",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "4",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:looting": "max([old_level],3)"
+      },
+      "emissive": {
+        "sky": 12,
+        "block": 12
+      },
+      "gui_stat": {
+        "modularis_plus_relic_prismatic_gem_sceptre": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.prismatic_gem_sceptre"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.prismatic_gem_sceptre.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚧󶛅󶛍󶚀󶚦󶛏󶛒󶛔󶛕󶛎󶛅",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

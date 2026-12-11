@@ -1,0 +1,39 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/planetary_calorite_lance_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "adastraplanets:chests/abandoned_camp/callisto",
+      "adastraplanets:chests/abandoned_camp/callisto_crates",
+      "adastraplanets:chests/abandoned_camp/rhea",
+      "adastraplanets:chests/abandoned_camp/rhea_crates",
+      "adastraplanets:chests/abandoned_camp/iapetus",
+      "adastraplanets:chests/abandoned_camp/iapetus_crates",
+      "adastraplanets:chests/abandoned_camp/miranda",
+      "adastraplanets:chests/abandoned_camp/miranda_crates",
+      "adastraplanets:chests/abandoned_camp/oberon",
+      "adastraplanets:chests/abandoned_camp/oberon_crates",
+      "adastraplanets:chests/abandoned_camp/titania",
+      "adastraplanets:chests/abandoned_camp/titania_crates",
+      "adastraplanets:chests/abandoned_camp/deimos",
+      "adastraplanets:chests/abandoned_camp/deimos_crates",
+      "adastraplanets:chests/abandoned_camp/phobos",
+      "adastraplanets:chests/abandoned_camp/phobos_crates"
+    ]
+  }
+}

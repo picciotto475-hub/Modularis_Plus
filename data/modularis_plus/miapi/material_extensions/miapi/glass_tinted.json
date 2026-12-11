@@ -1,0 +1,111 @@
+{
+  "key": "miapi:glass/tinted",
+  "groups": [
+    "modularis_plus_shadowed",
+    "modularis_plus_brittle"
+  ],
+  "modularis_plus_count_brittle": 1,
+  "modularis_plus_count_shadowed": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_ambush": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.ambush"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ambush.description"
+          }
+        },
+        "modularis_plus_glass_cannon": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_cannon"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_cannon.description"
+          }
+        },
+        "modularis_plus_glass_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_edge.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_razor_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.razor_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.razor_edge.description"
+          }
+        },
+        "modularis_plus_shatter": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.shatter"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shatter.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_phantom": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.phantom"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.phantom.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_shade_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.shade_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shade_arrow.description"
+          }
+        }
+      }
+    }
+  }
+}

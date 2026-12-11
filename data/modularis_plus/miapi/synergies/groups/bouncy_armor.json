@@ -1,0 +1,56 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_slimy"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "0-0.15*min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_slimy]))",
+          "operation": "*",
+          "target_operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0-0.02*min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_slimy]))",
+          "operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_bouncy": {
+          "value": "min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_slimy]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.bouncy"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bouncy.description"
+          }
+        }
+      }
+    }
+  }
+}

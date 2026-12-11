@@ -1,0 +1,98 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/base"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/heater/plate"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/reinforce"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/rim"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/round/plate"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/spike"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:shield/tower/plate"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_shelled"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 1,
+          "duration": 40,
+          "probability": 0.15
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "-0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_hunker_down": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.hunker_down"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hunker_down.description"
+          }
+        }
+      }
+    }
+  }
+}

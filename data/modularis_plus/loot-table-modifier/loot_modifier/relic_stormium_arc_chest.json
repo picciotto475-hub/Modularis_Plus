@@ -1,0 +1,27 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/stormium_arc_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "adastraplanets:chests/abandoned_camp/uranus",
+      "adastraplanets:chests/abandoned_camp/uranus_crates",
+      "adastraplanets:chests/abandoned_camp/neptune",
+      "adastraplanets:chests/abandoned_camp/neptune_crates"
+    ]
+  }
+}

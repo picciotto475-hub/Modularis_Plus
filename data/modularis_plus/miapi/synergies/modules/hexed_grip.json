@@ -1,0 +1,91 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/gauntlets"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/katar"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/knuckles"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/tonfa"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_cursed"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:weakness",
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.25,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:slowness",
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.25,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:wither",
+          "duration": 60,
+          "probability": 0.1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_hexed_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.hexed_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hexed_grip.description"
+          }
+        }
+      }
+    }
+  }
+}

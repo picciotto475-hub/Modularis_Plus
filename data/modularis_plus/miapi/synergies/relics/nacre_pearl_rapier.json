@@ -1,0 +1,73 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "the_beyond"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_nacre_pearl_rapier",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "the_beyond:nomads_blessing",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "miapi:generic.crit_chance",
+          "value": "0.4",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_nacre_pearl_rapier": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.nacre_pearl_rapier"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.nacre_pearl_rapier.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚮󶛏󶛍󶛁󶛄󶚇󶛓󶚀󶚥󶛄󶛇󶛅",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

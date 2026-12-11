@@ -1,0 +1,79 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "archaion"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_brave_knight_s_blade",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.3",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 1,
+          "duration": 80,
+          "probability": 0.25
+        },
+        {
+          "potion": "minecraft:strength",
+          "duration": 80,
+          "probability": 0.25
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_brave_knight_s_blade": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.brave_knight_s_blade"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.brave_knight_s_blade.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚫󶛎󶛉󶛇󶛈󶛔󶚇󶛓󶚀󶚶󶛁󶛌󶛏󶛒",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

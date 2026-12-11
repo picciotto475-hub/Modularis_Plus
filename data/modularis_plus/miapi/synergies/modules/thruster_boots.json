@@ -1,0 +1,113 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/wing/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/wing/boot_right"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_charged"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.elytra_rocket_efficiency",
+          "value": "0.3",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "durability": {
+        "operation": "**",
+        "value": "-0.15"
+      },
+      "gui_stat": {
+        "modularis_plus_thruster_boots": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.thruster_boots"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.thruster_boots.description"
+          }
+        }
+      }
+    }
+  }
+}

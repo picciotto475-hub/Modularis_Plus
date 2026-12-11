@@ -1,0 +1,68 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_archery"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_outpost_warbow",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:infinity": "max([old_level],1)"
+      },
+      "damage_command": [
+        {
+          "command": [
+            "execute if entity @s[type=#minecraft:illager] run damage @s 5 minecraft:magic"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        },
+        {
+          "command": [
+            "effect give @s minecraft:weakness 5 1"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_outpost_warbow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.outpost_warbow"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.outpost_warbow.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙒󶙡󶙩󶙤󶙥󶙲󶘧󶙳󶘠󶙄󶙯󶙯󶙭",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

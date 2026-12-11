@@ -1,0 +1,1481 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_frozen"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_feral"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_feral"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_feral"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_frozen"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_frozen"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "not",
+            "condition": {
+              "type": "module",
+              "module": "tm_armory:armor/chestplate"
+            }
+          },
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/front_chest"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/elytra_backplate"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/front_chest"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_left"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/front_chest"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_right"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/elytra_backplate"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_left"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/elytra_backplate"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_right"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_left"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_right"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_frozen"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/front_chest"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/elytra_backplate"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/front_chest"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_left"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/front_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/front_chest"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_right"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/elytra_backplate"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_left"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/socket/back_chest"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/elytra_backplate"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_right"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_left"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_left"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "type": "other_module",
+                        "condition": {
+                          "type": "and",
+                          "conditions": [
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/chain_crafted/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/default/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/heavy/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/scuba/arm_right"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_armory:armor/wing/arm_right"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_feral"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "material_group",
+                                    "material_group": "modularis_plus_feral"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": "0.15*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_frozen]+[collect.add.material.modularis_plus_count_feral])))+0.1*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_frozen]+[collect.add.material.modularis_plus_count_feral]))-1))+0.15*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_frozen]+[collect.add.material.modularis_plus_count_feral]))-2)"
+        }
+      ]
+    }
+  }
+}

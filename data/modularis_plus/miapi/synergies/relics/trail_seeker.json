@@ -1,0 +1,61 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_trail_seeker",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "minecraft:haste",
+          "amplifier": 1,
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:fortune": "max([old_level],2)"
+      },
+      "mining_telekinesis": true,
+      "gui_stat": {
+        "modularis_plus_relic_trail_seeker": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.trail_seeker"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.trail_seeker.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙐󶙡󶙴󶙨󶙦󶙩󶙮󶙤󶙥󶙲",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

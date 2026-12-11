@@ -1,0 +1,74 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "mowziesmobs"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_sculptor_s_geomancer_gauntlets",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "mowziesmobs:geomancy",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis_plus:relic/chance_25 run function modularis_plus:relic/launch"
+          ],
+          "runAt": "DEFENDER",
+          "onMeleeAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_sculptor_s_geomancer_gauntlets": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.sculptor_s_geomancer_gauntlets"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.sculptor_s_geomancer_gauntlets.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚧󶛅󶛏󶛍󶛁󶛎󶛃󶛙",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

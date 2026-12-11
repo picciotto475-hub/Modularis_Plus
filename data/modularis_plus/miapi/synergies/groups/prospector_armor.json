@@ -1,0 +1,55 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_precious"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "1*min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_precious]))",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0-0.03*min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_precious]))",
+          "operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_prospector": {
+          "value": "min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_precious]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.prospector"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.prospector.description"
+          }
+        }
+      }
+    }
+  }
+}

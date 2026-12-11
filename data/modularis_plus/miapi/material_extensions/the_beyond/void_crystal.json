@@ -1,0 +1,114 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "the_beyond"
+  },
+  "key": "modularis:the_beyond/void_crystal",
+  "groups": [
+    "modularis_plus_voidbound"
+  ],
+  "modularis_plus_count_crystal": 1,
+  "modularis_plus_count_voidbound": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_crystal_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.crystal_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.crystal_edge.description"
+          }
+        },
+        "modularis_plus_faceted": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.faceted"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.faceted.description"
+          }
+        },
+        "modularis_plus_glass_cannon": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_cannon"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_cannon.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_void_reaper": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.void_reaper"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.void_reaper.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_phantom": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.phantom"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.phantom.description"
+          }
+        },
+        "modularis_plus_void_step": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.void_step"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.void_step.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_arcane_focus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_focus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_focus.description"
+          }
+        }
+      }
+    }
+  }
+}

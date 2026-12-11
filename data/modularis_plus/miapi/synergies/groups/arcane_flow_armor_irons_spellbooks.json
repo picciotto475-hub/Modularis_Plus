@@ -1,0 +1,41 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_arcane"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": "(3*min(1,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_arcane])))+3*min(1,max(0,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_arcane]))-1))+4*max(0,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_arcane]))-2))*0.01",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ]
+    }
+  }
+}

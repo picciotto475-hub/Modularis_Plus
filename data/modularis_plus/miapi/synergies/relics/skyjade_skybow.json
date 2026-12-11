@@ -1,0 +1,74 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "aether"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "deep_aether"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_archery"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_skyjade_skybow",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:infinity": "max([old_level],1)"
+      },
+      "damage_command": [
+        {
+          "command": [
+            "effect give @s minecraft:levitation 2 1"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_skyjade_skybow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.skyjade_skybow"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.skyjade_skybow.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙓󶙫󶙹󶙷󶙡󶙲󶙤󶘠󶙖󶙯󶙬󶙬󶙥󶙹",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

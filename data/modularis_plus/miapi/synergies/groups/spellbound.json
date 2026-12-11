@@ -1,0 +1,48 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_enchanted"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "luminious_learning": "0.375*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_enchanted]-1)))+0.375*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_enchanted]-1))-1))+0.5*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_enchanted]-1))-2)",
+      "durability": {
+        "operation": "**",
+        "value": "0-0.1*min(3,max(0,[collect.add.material.modularis_plus_count_enchanted]-1))"
+      },
+      "gui_stat": {
+        "modularis_plus_spellbound": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_enchanted]-1))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.spellbound"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.spellbound.description"
+          }
+        }
+      }
+    }
+  }
+}

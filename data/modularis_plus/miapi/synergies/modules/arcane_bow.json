@@ -1,0 +1,105 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/long"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/recurve"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/arm/short"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/arrow_holder"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/sniper"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/string/netherite"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/string/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/string/sinew"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_arcane"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:power": "max([old_level],2)"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "-0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_arcane_bow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_bow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_bow.description"
+          }
+        }
+      }
+    }
+  }
+}

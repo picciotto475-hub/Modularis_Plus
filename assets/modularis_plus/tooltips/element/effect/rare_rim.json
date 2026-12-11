@@ -1,0 +1,15 @@
+{
+  "type": "obscure_tooltips:rim_light",
+  "outer_palette": {
+    "top_left": "#3078BEE1",
+    "top_right": "#3078BEE1",
+    "bottom_left": "#20326E96",
+    "bottom_right": "#20326E96"
+  },
+  "inner_palette": {
+    "top_left": "#0078BEE1",
+    "top_right": "#0078BEE1",
+    "bottom_left": "#0078BEE1",
+    "bottom_right": "#0078BEE1"
+  }
+}

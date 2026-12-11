@@ -1,0 +1,142 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_draconic"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_heavy"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_heavy"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_heavy"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_draconic"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_draconic"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.scale",
+          "value": "0.1*min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))",
+          "operation": "*",
+          "target_operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "0.05*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy])))+0.05*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))-1))+0.1*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))-2)",
+          "operation": "*",
+          "target_operation": "*"
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "0.3*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy])))+0.3*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))-1))+0.4*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))-2)",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0-0.05*min(1,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy])))-0.05*min(1,max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))-1))-0.1*max(0,min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))-2)",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_titan": {
+          "value": "min(3,max(0,2-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_draconic]+[collect.add.material.modularis_plus_count_heavy]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.titan"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.titan.description"
+          }
+        }
+      },
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      },
+      "glint_settings": {
+        "is_item": true,
+        "should_render_glint": true,
+        "speed": 1.0,
+        "rainbow_speed": 1.0,
+        "strength": 1.0,
+        "colors": [
+          -1068149249,
+          -1056964609
+        ]
+      }
+    }
+  }
+}

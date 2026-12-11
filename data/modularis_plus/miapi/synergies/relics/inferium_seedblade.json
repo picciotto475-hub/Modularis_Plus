@@ -1,0 +1,76 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "mysticalagriculture"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_inferium_seedblade",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:relic_harvest",
+          "type": "miapi:area_harvest_ability",
+          "priority": 6,
+          "data": {
+            "range": 2
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "2",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_inferium_seedblade": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.inferium_seedblade"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.inferium_seedblade.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙇󶙲󶙥󶙥󶙮󶘠󶙔󶙨󶙵󶙭󶙢",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

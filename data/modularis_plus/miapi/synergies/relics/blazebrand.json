@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_blazebrand",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],3)"
+      },
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "on_kill_explosion": {
+        "strength": 1.5,
+        "chance": 1,
+        "destroyBlocks": false,
+        "entityStrength": 5,
+        "entityMaxDamage": 8,
+        "entityRadius": 3
+      },
+      "gui_stat": {
+        "modularis_plus_relic_blazebrand": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.blazebrand"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.blazebrand.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚩󶛎󶛆󶛅󶛒󶛎󶛏",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

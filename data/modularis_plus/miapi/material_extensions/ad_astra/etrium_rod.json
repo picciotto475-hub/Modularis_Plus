@@ -1,0 +1,110 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ad_astra"
+  },
+  "key": "modularis:ad_astra/etrium_rod",
+  "groups": [
+    "modularis_plus_astral"
+  ],
+  "modularis_plus_count_astral": 1,
+  "modularis_plus_count_rod": 1,
+  "properties": {
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_moonwalker": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.moonwalker"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.moonwalker.description"
+          }
+        },
+        "modularis_plus_pike": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pike"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pike.description"
+          }
+        },
+        "modularis_plus_weightless": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.weightless"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.weightless.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_starshot": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.starshot"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.starshot.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_star_compass": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.star_compass"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.star_compass.description"
+          }
+        },
+        "modularis_plus_tailwind": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.tailwind"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tailwind.description"
+          }
+        },
+        "modularis_plus_thermal_wings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.thermal_wings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.thermal_wings.description"
+          }
+        }
+      }
+    }
+  }
+}

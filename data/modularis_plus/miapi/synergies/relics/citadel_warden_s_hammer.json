@@ -1,0 +1,78 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "irons_spellbooks"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_citadel_warden_s_hammer",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:holy_spell_power",
+          "value": "0.3",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:smite": "max([old_level],3)"
+      },
+      "on_hit_potion": [
+        {
+          "potion": "irons_spellbooks:fortify",
+          "amplifier": 1,
+          "duration": 120,
+          "probability": 0.25
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_citadel_warden_s_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.citadel_warden_s_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.citadel_warden_s_hammer.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜓󶜡󶜮󶜣󶜴󶜩󶜦󶜩󶜥󶜤󶛠󶜂󶜵󶜬󶜷󶜡󶜲󶜫",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

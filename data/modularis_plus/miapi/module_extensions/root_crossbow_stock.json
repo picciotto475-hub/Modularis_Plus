@@ -1,0 +1,8 @@
+{
+  "tag": "crossbow_stock",
+  "merge": {
+    "module_tag": [
+      "modularis_plus_root"
+    ]
+  }
+}

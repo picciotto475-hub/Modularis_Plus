@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_archery"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "unusualend"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tm_archery",
+        "unusualend"
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "modularis_plus:relics/test/warped_ship_prismalite_bow"
+    }
+  ],
+  "table": "modularis_plus:relics/always/warped_ship_prismalite_bow"
+}

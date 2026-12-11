@@ -1,0 +1,55 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_brittle"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.12*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]-1)))+0.13*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]-1))-1))+0.15*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]-1))-2)",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "durability": {
+        "operation": "**",
+        "value": "0-0.15*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]-1)))-0.1*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]-1))-1))-0.05*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]-1))-2)"
+      },
+      "gui_stat": {
+        "modularis_plus_glass_edge": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_brittle]-1))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_edge.description"
+          }
+        }
+      }
+    }
+  }
+}

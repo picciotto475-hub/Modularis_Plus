@@ -1,0 +1,65 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "or",
+          "conditions": [
+            {
+              "type": "material_group",
+              "material_group": "fabric"
+            },
+            {
+              "type": "material_group",
+              "material_group": "wool"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "0-0.1*min(1,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric])))-0.1*min(1,max(0,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]))-1))-0.15*max(0,min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]))-2)",
+          "operation": "*",
+          "target_operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0-0.03*min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]))",
+          "operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_woven": {
+          "value": "min(3,max(0,3-[collect.add.module.modularis_plus_slots]+[collect.add.material.modularis_plus_count_fabric]))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.woven"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.woven.description"
+          }
+        }
+      }
+    }
+  }
+}

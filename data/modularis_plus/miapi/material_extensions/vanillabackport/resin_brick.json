@@ -1,0 +1,200 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "vanillabackport"
+  },
+  "key": "modularis:vanillabackport/resin_brick",
+  "groups": [
+    "modularis_plus_verdant",
+    "modularis_plus_brittle"
+  ],
+  "modularis_plus_count_brittle": 1,
+  "modularis_plus_count_stone": 1,
+  "modularis_plus_count_verdant": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_colossus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.colossus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.colossus.description"
+          }
+        },
+        "modularis_plus_glass_cannon": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_cannon"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_cannon.description"
+          }
+        },
+        "modularis_plus_glass_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_edge.description"
+          }
+        },
+        "modularis_plus_quake_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.quake_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quake_hammer.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_razor_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.razor_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.razor_edge.description"
+          }
+        },
+        "modularis_plus_shatter": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.shatter"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shatter.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_bedrock": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.bedrock"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bedrock.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_overgrowth": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.overgrowth"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.overgrowth.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_ocean_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.ocean_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ocean_current.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_lumberjack": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.lumberjack"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.lumberjack.description"
+          }
+        },
+        "modularis_plus_pacifist": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.pacifist"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pacifist.description"
+          }
+        },
+        "modularis_plus_quarry_rhythm": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.quarry_rhythm"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quarry_rhythm.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_ability": {
+      "gui_stat": {
+        "modularis_plus_harvest_scythe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.harvest_scythe"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.harvest_scythe.description"
+          }
+        }
+      }
+    }
+  }
+}

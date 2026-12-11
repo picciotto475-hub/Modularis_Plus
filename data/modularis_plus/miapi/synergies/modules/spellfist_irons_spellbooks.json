@@ -1,0 +1,68 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/gauntlets"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/katar"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/knuckles"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/tonfa"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_arcane"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": "0.25",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

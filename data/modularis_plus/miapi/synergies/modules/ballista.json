@@ -1,0 +1,112 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/arms/large"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/arms/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/arms/short"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/attachments/magazine"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/attachments/quickloader"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/attachments/sights"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/attachments/styrup"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/stock/magazine"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/stock/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/string/netherite"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/string/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/string/sinew"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_heavy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "projectile_damage": {
+        "operation": "+",
+        "value": "50"
+      },
+      "fake_enchants": {
+        "minecraft:piercing": "max([old_level],2)"
+      },
+      "draw_time": {
+        "operation": "*",
+        "value": "1"
+      },
+      "gui_stat": {
+        "modularis_plus_ballista": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.ballista"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ballista.description"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "aether"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "deep_aether"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_skyforged_brass_glaive",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "2",
+          "operation": "+",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.4",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "damage_command": [
+        {
+          "command": [
+            "function modularis_plus:relic/small_launch"
+          ],
+          "runAt": "DEFENDER",
+          "onMeleeAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_skyforged_brass_glaive": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.skyforged_brass_glaive"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.skyforged_brass_glaive.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚳󶛋󶛙󶛆󶛏󶛒󶛇󶛅󶛄",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_charged"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_lightweight"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_lightweight"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_lightweight"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_charged"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_charged"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "0.1*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_charged]+[collect.add.material.modularis_plus_count_lightweight]-2)))+0.1*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_charged]+[collect.add.material.modularis_plus_count_lightweight]-2))-1))+0.15*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_charged]+[collect.add.material.modularis_plus_count_lightweight]-2))-2)",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.05*min(3,max(0,[collect.add.material.modularis_plus_count_charged]+[collect.add.material.modularis_plus_count_lightweight]-2))",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0-0.1*min(3,max(0,[collect.add.material.modularis_plus_count_charged]+[collect.add.material.modularis_plus_count_lightweight]-2))",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_quicksilver": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_charged]+[collect.add.material.modularis_plus_count_lightweight]-2))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.quicksilver"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quicksilver.description"
+          }
+        }
+      }
+    }
+  }
+}

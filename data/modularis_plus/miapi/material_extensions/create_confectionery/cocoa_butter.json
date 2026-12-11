@@ -1,0 +1,82 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "key": "modularis:create_confectionery/cocoa_butter",
+  "groups": [
+    "modularis_plus_sweet"
+  ],
+  "modularis_plus_count_fabric": 1,
+  "modularis_plus_count_sweet": 1,
+  "properties": {
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_dancer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.dancer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dancer.description"
+          }
+        },
+        "modularis_plus_hush": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.hush"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hush.description"
+          }
+        },
+        "modularis_plus_sugar_high": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.sugar_high"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.sugar_high.description"
+          }
+        },
+        "modularis_plus_woven": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.woven"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.woven.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_wingsuit": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.wingsuit"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wingsuit.description"
+          }
+        }
+      }
+    }
+  }
+}

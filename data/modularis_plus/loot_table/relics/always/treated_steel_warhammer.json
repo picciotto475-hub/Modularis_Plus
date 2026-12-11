@@ -1,0 +1,78 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "immersiveengineering",
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_hammer",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handle/tool",
+                  "data": {
+                    "miapi:material": "modularis:immersiveengineering/stick_treated",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "tool_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_treated_steel_warhammer"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "guard": {
+                      "key": "tm_arsenal:guard/tool_adapter",
+                      "child": {
+                        "tool_head": {
+                          "key": "tm_arsenal:tool/hammer",
+                          "data": {
+                            "miapi:material": "modularis:immersiveengineering/ingot_steel"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶙔󶙲󶙥󶙡󶙴󶙥󶙤󶘠󶙓󶙴󶙥󶙥󶙬󶘠󶙗󶙡󶙲󶙨󶙡󶙭󶙭󶙥󶙲\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "rare"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_archery"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tm_archery"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 8
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_archery:arrow/shaft/normal",
+                  "data": {
+                    "miapi:material": "miapi:wood/wood",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "arrow",
+                        "arrow_shaft",
+                        "modularis_plus_relic_voidstep_arrow"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "head": {
+                      "key": "tm_archery:arrow/head/normal",
+                      "data": {
+                        "miapi:material": "miapi:stone/obsidian"
+                      }
+                    },
+                    "shaft": {
+                      "key": "tm_archery:arrow/tail/fletching",
+                      "data": {
+                        "miapi:material": "miapi:fletching/feather"
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶙖󶙯󶙩󶙤󶙳󶙴󶙥󶙰󶘠󶙁󶙲󶙲󶙯󶙷\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "rare"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "create_deep_dark"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_armory"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_echo_shroud_leggings",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:swift_sneak": "max([old_level],3)"
+      },
+      "passive_potion": [
+        {
+          "potion": "minecraft:night_vision",
+          "probability": 1
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_echo_shroud_leggings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.echo_shroud_leggings"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.echo_shroud_leggings.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙄󶙥󶙥󶙰󶘠󶙓󶙩󶙬󶙥󶙮󶙣󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/gauntlets"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/katar"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/knuckles"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/tonfa"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_ender"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "2",
+          "operation": "+",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "-0.2",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_rift_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_knuckles.description"
+          }
+        }
+      }
+    }
+  }
+}

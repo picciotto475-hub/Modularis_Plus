@@ -1,0 +1,782 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_ancient"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_frozen"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_frozen"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_frozen"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_ancient"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_ancient"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "other_module",
+            "condition": {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_ancient"
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "material_group",
+                            "material_group": "modularis_plus_ancient"
+                          },
+                          {
+                            "type": "child",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_ancient"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "or",
+                                    "conditions": [
+                                      {
+                                        "type": "material_group",
+                                        "material_group": "modularis_plus_ancient"
+                                      },
+                                      {
+                                        "type": "child",
+                                        "condition": {
+                                          "type": "material_group",
+                                          "material_group": "modularis_plus_ancient"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/cross"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/round"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/socket"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/spike"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_ancient"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_ancient"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/cross"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/round"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/socket"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/spike"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_ancient"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_ancient"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_ancient"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_ancient"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/large/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/conduit"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/end_crystal"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_eye"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_pearl"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/nether_star"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/small/gemstone"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_ancient"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_ancient"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/large/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/conduit"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/end_crystal"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_eye"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_pearl"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/nether_star"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/small/gemstone"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_ancient"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_ancient"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_ancient"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_ancient"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "other_module",
+            "condition": {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_frozen"
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "material_group",
+                            "material_group": "modularis_plus_frozen"
+                          },
+                          {
+                            "type": "child",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                },
+                                {
+                                  "type": "child",
+                                  "condition": {
+                                    "type": "or",
+                                    "conditions": [
+                                      {
+                                        "type": "material_group",
+                                        "material_group": "modularis_plus_frozen"
+                                      },
+                                      {
+                                        "type": "child",
+                                        "condition": {
+                                          "type": "material_group",
+                                          "material_group": "modularis_plus_frozen"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/cross"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/round"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/socket"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:pommel/spike"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_frozen"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/cross"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/round"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/socket"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:pommel/spike"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_frozen"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_frozen"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_frozen"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_frozen"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/large/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/conduit"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/end_crystal"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_eye"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/ender_pearl"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/gemstone"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/medium/nether_star"
+                              },
+                              {
+                                "type": "module",
+                                "module": "tm_arsenal:gem/small/gemstone"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_frozen"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "material_group",
+                                  "material_group": "modularis_plus_frozen"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "child",
+                      "condition": {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "not",
+                            "condition": {
+                              "type": "or",
+                              "conditions": [
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/large/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/conduit"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/end_crystal"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_eye"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/ender_pearl"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/gemstone"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/medium/nether_star"
+                                },
+                                {
+                                  "type": "module",
+                                  "module": "tm_arsenal:gem/small/gemstone"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "material_group",
+                                "material_group": "modularis_plus_frozen"
+                              },
+                              {
+                                "type": "child",
+                                "condition": {
+                                  "type": "or",
+                                  "conditions": [
+                                    {
+                                      "type": "material_group",
+                                      "material_group": "modularis_plus_frozen"
+                                    },
+                                    {
+                                      "type": "child",
+                                      "condition": {
+                                        "type": "or",
+                                        "conditions": [
+                                          {
+                                            "type": "material_group",
+                                            "material_group": "modularis_plus_frozen"
+                                          },
+                                          {
+                                            "type": "child",
+                                            "condition": {
+                                              "type": "material_group",
+                                              "material_group": "modularis_plus_frozen"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": "1*min(3,max(0,[collect.add.material.modularis_plus_count_ancient]+[collect.add.material.modularis_plus_count_frozen]-2))",
+          "duration": 60,
+          "target_self": false,
+          "probability": "0.2*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_ancient]+[collect.add.material.modularis_plus_count_frozen]-2)))+0.1*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ancient]+[collect.add.material.modularis_plus_count_frozen]-2))-1))+0.2*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ancient]+[collect.add.material.modularis_plus_count_frozen]-2))-2)",
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:slowness",
+          "duration": 40,
+          "probability": "0.1*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_ancient]+[collect.add.material.modularis_plus_count_frozen]-2)))+0.05*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ancient]+[collect.add.material.modularis_plus_count_frozen]-2))-1))+0.05*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_ancient]+[collect.add.material.modularis_plus_count_frozen]-2))-2)",
+          "equipment_slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

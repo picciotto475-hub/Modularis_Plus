@@ -1,0 +1,25 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/skyforged_brass_glaive_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "aether:chests/dungeon/gold/gold_dungeon_treasure",
+      "deep_aether:chests/dungeon/brass/brass_dungeon_treasure"
+    ]
+  }
+}

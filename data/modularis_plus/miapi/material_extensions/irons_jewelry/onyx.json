@@ -1,0 +1,191 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_jewelry"
+  },
+  "key": "modularis:irons_jewelry/onyx",
+  "groups": [
+    "modularis_plus_shadowed",
+    "modularis_plus_precious"
+  ],
+  "modularis_plus_count_precious": 1,
+  "modularis_plus_count_shadowed": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_ambush": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.ambush"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ambush.description"
+          }
+        },
+        "modularis_plus_backstab": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.backstab"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.backstab.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_phantom": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.phantom"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.phantom.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_crowned": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.crowned"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.crowned.description"
+          }
+        },
+        "modularis_plus_golden_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.golden_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.golden_knuckles.description"
+          }
+        },
+        "modularis_plus_golden_lore": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.golden_lore"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.golden_lore.description"
+          }
+        },
+        "modularis_plus_golden_touch": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.golden_touch"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.golden_touch.description"
+          }
+        },
+        "modularis_plus_plunder": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.plunder"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.plunder.description"
+          }
+        },
+        "modularis_plus_prospecting": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.prospecting"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.prospecting.description"
+          }
+        },
+        "modularis_plus_prospector": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.prospector"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.prospector.description"
+          }
+        },
+        "modularis_plus_prospector_s_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.prospector_s_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.prospector_s_hammer.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_golden_favor": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.golden_favor"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.golden_favor.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_shade_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.shade_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shade_arrow.description"
+          }
+        }
+      }
+    }
+  }
+}

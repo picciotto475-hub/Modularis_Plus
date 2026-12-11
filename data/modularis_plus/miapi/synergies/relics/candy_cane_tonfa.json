@@ -1,0 +1,80 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "create_confectionery"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_candy_cane_tonfa",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_kill_potion": [
+        {
+          "potion": "create_confectionery:stimulation",
+          "duration": 200,
+          "probability": 1.0
+        },
+        {
+          "potion": "minecraft:saturation",
+          "duration": 1,
+          "probability": 1.0
+        }
+      ],
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 40,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_candy_cane_tonfa": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.candy_cane_tonfa"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.candy_cane_tonfa.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙓󶙵󶙧󶙡󶙲󶘠󶙈󶙩󶙧󶙨",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

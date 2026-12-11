@@ -1,0 +1,8 @@
+{
+  "tag": "tool_handle",
+  "merge": {
+    "module_tag": [
+      "modularis_plus_root"
+    ]
+  }
+}

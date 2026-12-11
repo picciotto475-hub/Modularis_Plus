@@ -1,0 +1,66 @@
+{
+  "load_condition": {
+    "type": "or",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "unusualend"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "the_beyond"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "galosphere"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "silentgems"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "adastraplanets"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "ars_nouveau"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "quark"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "caverns_and_chasms"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "mythicupgrades"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "endrem"
+      }
+    ]
+  },
+  "key": "miapi:crystal/emerald",
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_gambler": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.gambler"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.gambler.description"
+          }
+        }
+      }
+    }
+  }
+}

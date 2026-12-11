@@ -1,0 +1,58 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_headsman_s_axe",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "executioner": 150,
+      "on_kill_potion": [
+        {
+          "potion": "minecraft:instant_health",
+          "amplifier": 1,
+          "duration": 1,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_headsman_s_axe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.headsman_s_axe"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.headsman_s_axe.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜆󶜩󶜮󶜡󶜬󶛠󶜖󶜥󶜲󶜤󶜩󶜣󶜴",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "irons_spellbooks"
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "mod_loaded",
+            "mod": "adastraplanets"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "enigmaticlegacyplus"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "silentgems"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "mythicupgrades"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "aether"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "galosphere"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "irons_jewelry"
+          }
+        ]
+      }
+    ]
+  },
+  "key": "modularis:irons_spellbooks/holy_upgrade_orb",
+  "properties": {
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_holy_dawn": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.holy_dawn"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.holy_dawn.description"
+          }
+        }
+      }
+    }
+  }
+}

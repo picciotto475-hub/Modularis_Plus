@@ -1,0 +1,99 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "enigmaticlegacyplus"
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "mod_loaded",
+            "mod": "netherex"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "tconstruct"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "reliquary"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "endrem"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "luminous_nether"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "mythsandlegends"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "deeperdarker"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "mysticalagriculture"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "born_in_chaos_v1"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "ars_nouveau"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "unusualend"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "netherexp"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "cataclysm"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "irons_spellbooks"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "caverns_and_chasms"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "legionary"
+          }
+        ]
+      }
+    ]
+  },
+  "key": "modularis:enigmaticlegacyplus/evil_ingot",
+  "properties": {
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_necromancy": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.necromancy"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.necromancy.description"
+          }
+        }
+      }
+    }
+  }
+}

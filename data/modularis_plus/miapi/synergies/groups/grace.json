@@ -1,0 +1,52 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_blessed"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "0-0.05*min(3,max(0,[collect.add.material.modularis_plus_count_blessed]-1))",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_grace": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_blessed]-1))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.grace"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.grace.description"
+          }
+        }
+      }
+    }
+  }
+}

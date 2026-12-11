@@ -1,0 +1,82 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "create"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_brass_clockwork_pickaxe",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "mining_shape": [
+        {
+          "condition": {
+            "type": "block_tag",
+            "tags": [
+              "mineable/pickaxe"
+            ]
+          },
+          "mode": {
+            "type": "staggered",
+            "speed": "5"
+          },
+          "shape": {
+            "type": "cube",
+            "width": "3",
+            "height": "3",
+            "depth": "1"
+          }
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:efficiency": "max([old_level],5)"
+      },
+      "mining_telekinesis": true,
+      "gui_stat": {
+        "modularis_plus_relic_brass_clockwork_pickaxe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.brass_clockwork_pickaxe"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.brass_clockwork_pickaxe.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚣󶛌󶛏󶛃󶛋󶛗󶛏󶛒󶛋󶚀󶚤󶛒󶛉󶛌󶛌",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/dagger"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/greatsword"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/katana"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/longsword"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/rapier"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/scythe"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/sickle"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/socket_blade"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/spear"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/throwing_knife"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/trident"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/zweihaender"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/gauntlets"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/katar"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/knuckles"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/tonfa"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_lightweight"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "0.8",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "-0.5",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_flurry": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.flurry"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.flurry.description"
+          }
+        }
+      },
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      },
+      "glint_settings": {
+        "is_item": true,
+        "should_render_glint": true,
+        "speed": 1.0,
+        "rainbow_speed": 1.0,
+        "strength": 1.0,
+        "colors": [
+          -1056964779,
+          -1056964609
+        ]
+      }
+    }
+  }
+}

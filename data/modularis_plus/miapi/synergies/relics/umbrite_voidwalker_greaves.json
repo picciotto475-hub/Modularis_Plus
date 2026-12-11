@@ -1,0 +1,76 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "adastraplanets"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_armory"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_umbrite_voidwalker_greaves",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "minecraft:night_vision",
+          "probability": 1
+        },
+        {
+          "potion": "minecraft:speed",
+          "probability": 1
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.5",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_umbrite_voidwalker_greaves": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.umbrite_voidwalker_greaves"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.umbrite_voidwalker_greaves.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜖󶜯󶜩󶜤󶛠󶜗󶜡󶜬󶜫",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

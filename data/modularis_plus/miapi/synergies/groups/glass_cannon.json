@@ -1,0 +1,133 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_brittle"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "crystal"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "crystal"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "crystal"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_brittle"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_brittle"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.crit_damage",
+          "value": "0.3*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]+[collect.add.material.modularis_plus_count_crystal]-2)))+0.3*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]+[collect.add.material.modularis_plus_count_crystal]-2))-1))+0.4*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]+[collect.add.material.modularis_plus_count_crystal]-2))-2)",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "0-0.1*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]+[collect.add.material.modularis_plus_count_crystal]-2)))-0.1*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]+[collect.add.material.modularis_plus_count_crystal]-2))-1))-0.2*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_brittle]+[collect.add.material.modularis_plus_count_crystal]-2))-2)",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_glass_cannon": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_brittle]+[collect.add.material.modularis_plus_count_crystal]-2))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_cannon"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_cannon.description"
+          }
+        }
+      },
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      },
+      "glint_settings": {
+        "is_item": true,
+        "should_render_glint": true,
+        "speed": 1.0,
+        "rainbow_speed": 1.0,
+        "strength": 1.0,
+        "colors": [
+          -1056964779,
+          -1056964609
+        ]
+      }
+    }
+  }
+}

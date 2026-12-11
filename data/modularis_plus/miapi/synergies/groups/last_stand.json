@@ -1,0 +1,113 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_sanguine"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_heavy"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_heavy"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_heavy"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_sanguine"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_sanguine"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "executioner": "15*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_sanguine]+[collect.add.material.modularis_plus_count_heavy]-2)))+15*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_sanguine]+[collect.add.material.modularis_plus_count_heavy]-2))-1))+20*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_sanguine]+[collect.add.material.modularis_plus_count_heavy]-2))-2)",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "0-0.05*min(3,max(0,[collect.add.material.modularis_plus_count_sanguine]+[collect.add.material.modularis_plus_count_heavy]-2))",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_last_stand": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_sanguine]+[collect.add.material.modularis_plus_count_heavy]-2))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.last_stand"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.last_stand.description"
+          }
+        }
+      }
+    }
+  }
+}

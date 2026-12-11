@@ -1,0 +1,70 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "immersiveengineering"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_treated_steel_warhammer",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "immersiveengineering:concrete_feet",
+          "duration": 60,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:unbreaking": "max([old_level],3)"
+      },
+      "gui_stat": {
+        "modularis_plus_relic_treated_steel_warhammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.treated_steel_warhammer"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.treated_steel_warhammer.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙃󶙯󶙮󶙣󶙲󶙥󶙴󶙥󶘠󶙃󶙲󶙵󶙳󶙨",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

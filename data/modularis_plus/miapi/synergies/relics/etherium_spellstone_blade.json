@@ -1,0 +1,80 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "enigmaticlegacyplus"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_etherium_spellstone_blade",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "enigmaticlegacyplus:starlight_blessing",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.4",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "enigmaticlegacyplus:pure_resistance",
+          "duration": 80,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_etherium_spellstone_blade": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.etherium_spellstone_blade"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.etherium_spellstone_blade.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜅󶜴󶜨󶜥󶜲󶜩󶜵󶜭󶛠󶜗󶜡󶜲󶜤",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

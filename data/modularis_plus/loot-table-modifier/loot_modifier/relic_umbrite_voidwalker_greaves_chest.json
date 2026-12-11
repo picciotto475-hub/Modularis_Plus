@@ -1,0 +1,31 @@
+{
+  "actions": [
+    {
+      "type": "loot-table-modifier:pool_add",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "modularis_plus:relics/fabric/umbrite_voidwalker_greaves_chest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "predicate": {
+    "type": "loot-table-modifier:table",
+    "identifiers": [
+      "adastraplanets:chests/abandoned_camp/pluto",
+      "adastraplanets:chests/abandoned_camp/pluto_crates",
+      "adastraplanets:chests/abandoned_camp/charon",
+      "adastraplanets:chests/abandoned_camp/charon_crates",
+      "adastraplanets:chests/abandoned_camp/eris",
+      "adastraplanets:chests/abandoned_camp/eris_crates",
+      "adastraplanets:chests/abandoned_camp/dysnomia",
+      "adastraplanets:chests/abandoned_camp/dysnomia_crates"
+    ]
+  }
+}

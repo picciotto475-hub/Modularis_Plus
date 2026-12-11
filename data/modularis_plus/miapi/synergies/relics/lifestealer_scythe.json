@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "born_in_chaos_v1"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_lifestealer_scythe",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "leeching": "20",
+      "on_kill_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 1,
+          "duration": 80,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_lifestealer_scythe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.lifestealer_scythe"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.lifestealer_scythe.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚬󶛉󶛆󶛅󶚀󶚤󶛒󶛁󶛉󶛎",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/excavator"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/hammer"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/hoe_front"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/pickaxe_back"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/pickaxe_front"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/shovel"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_precious"
+            }
+          ]
+        }
+      },
+      {
+        "type": "not",
+        "condition": {
+          "type": "module",
+          "module": "tm_arsenal:handle/tool"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:looting": "max([old_level],1)"
+      }
+    }
+  }
+}

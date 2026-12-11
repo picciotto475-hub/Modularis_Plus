@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "ad_astra"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_lunar_leap_katars",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:relic_moonleap",
+          "type": "miapi:command",
+          "priority": 6,
+          "data": {
+            "command": [
+              "execute store result score @s mp_relic run return 3"
+            ],
+            "min_hold": 6,
+            "cooldown": 160
+          }
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_lunar_leap_katars": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.lunar_leap_katars"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.lunar_leap_katars.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙍󶙯󶙯󶙮󶙬󶙥󶙡󶙰",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

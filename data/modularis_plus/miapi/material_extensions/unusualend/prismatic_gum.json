@@ -1,0 +1,117 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/prismatic_gum",
+  "groups": [
+    "modularis_plus_slimy",
+    "modularis_plus_prismatic",
+    "modularis_plus_sweet"
+  ],
+  "modularis_plus_count_prismatic": 1,
+  "modularis_plus_count_slimy": 1,
+  "modularis_plus_count_sweet": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_gambler": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.gambler"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.gambler.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_bounce": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.bounce"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bounce.description"
+          }
+        },
+        "modularis_plus_bouncy": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.bouncy"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bouncy.description"
+          }
+        },
+        "modularis_plus_bouncy_fists": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.bouncy_fists"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bouncy_fists.description"
+          }
+        },
+        "modularis_plus_sugar_high": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.sugar_high"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.sugar_high.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_kaleidoscope": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.kaleidoscope"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.kaleidoscope.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_prism_volley": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.prism_volley"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.prism_volley.description"
+          }
+        }
+      }
+    }
+  }
+}

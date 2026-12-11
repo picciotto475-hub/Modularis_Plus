@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "quark"
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "mod_loaded",
+            "mod": "aether"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "ad_astra"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "adastraplanets"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "unusualend"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "tconstruct"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "silentgems"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "ars_nouveau"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "deep_aether"
+          }
+        ]
+      }
+    ]
+  },
+  "key": "modularis:quark/dragon_scale",
+  "properties": {
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_dragon_wings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.dragon_wings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dragon_wings.description"
+          }
+        }
+      }
+    }
+  }
+}

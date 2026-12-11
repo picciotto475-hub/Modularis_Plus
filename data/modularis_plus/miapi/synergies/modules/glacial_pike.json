@@ -1,0 +1,84 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/spear"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/trident"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/scythe"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_frozen"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 1.0,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "-0.2",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_glacial_pike": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.glacial_pike"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glacial_pike.description"
+          }
+        }
+      }
+    }
+  }
+}

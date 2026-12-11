@@ -1,0 +1,83 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/spear"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/trident"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/scythe"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_verdant"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:area_harvest",
+          "type": "miapi:area_harvest_ability",
+          "priority": 5,
+          "data": {
+            "range": 2
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "-0.15",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_harvest_scythe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.harvest_scythe"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.harvest_scythe.description"
+          }
+        }
+      }
+    }
+  }
+}

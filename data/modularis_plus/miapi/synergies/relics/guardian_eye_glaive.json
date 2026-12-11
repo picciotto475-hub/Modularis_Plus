@@ -1,0 +1,78 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "endrem"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_guardian_eye_glaive",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "minecraft:conduit_power",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:channeling": "max([old_level],1)"
+      },
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:mining_fatigue",
+          "amplifier": 2,
+          "duration": 80,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_guardian_eye_glaive": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.guardian_eye_glaive"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.guardian_eye_glaive.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚥󶛌󶛄󶛅󶛒󶚀󶚧󶛁󶛚󶛅",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

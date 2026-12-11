@@ -1,0 +1,56 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_armory"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_bastion_wall",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "is_piglin_gold": true,
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "probability": 1
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_bastion_wall": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.bastion_wall"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.bastion_wall.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚥󶛍󶛂󶛅󶛒󶚀󶚷󶛁󶛒󶛄",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

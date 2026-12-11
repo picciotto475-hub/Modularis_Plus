@@ -1,0 +1,84 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "twilightforest"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_hydra_s_fang",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],3)"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.2",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "on_kill_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 1,
+          "duration": 120,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_hydra_s_fang": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.hydra_s_fang"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.hydra_s_fang.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜈󶜹󶜤󶜲󶜡󶛧󶜳󶛠󶜂󶜲󶜥󶜡󶜴󶜨",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

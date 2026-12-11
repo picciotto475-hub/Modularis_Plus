@@ -1,0 +1,70 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "oreganized"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_electrum_shockblade",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:smite": "max([old_level],5)"
+      },
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis_plus:relic/chance_20 run function modularis_plus:relic/lightning"
+          ],
+          "runAt": "DEFENDER",
+          "onMeleeAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_electrum_shockblade": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.electrum_shockblade"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.electrum_shockblade.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚫󶛉󶛎󶛅󶛔󶛉󶛃󶚀󶚳󶛈󶛏󶛃󶛋",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

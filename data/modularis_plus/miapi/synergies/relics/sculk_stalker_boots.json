@@ -1,0 +1,70 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "deeperdarker"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_armory"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_sculk_stalker_boots",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "step_noise_cancel": true,
+      "fake_enchants": {
+        "minecraft:swift_sneak": "max([old_level],3)"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.2",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_sculk_stalker_boots": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.sculk_stalker_boots"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.sculk_stalker_boots.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙓󶙩󶙬󶙥󶙮󶙴󶘠󶙓󶙴󶙡󶙬󶙫󶙥󶙲",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

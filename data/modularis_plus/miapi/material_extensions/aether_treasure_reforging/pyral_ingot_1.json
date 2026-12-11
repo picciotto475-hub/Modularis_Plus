@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "aether_treasure_reforging"
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "mod_loaded",
+            "mod": "aether"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "ad_astra"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "adastraplanets"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "unusualend"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "tconstruct"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "silentgems"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "ars_nouveau"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "deep_aether"
+          }
+        ]
+      }
+    ]
+  },
+  "key": "modularis:aether_treasure_reforging/pyral_ingot",
+  "properties": {
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_gentle_descent": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.gentle_descent"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.gentle_descent.description"
+          }
+        }
+      }
+    }
+  }
+}

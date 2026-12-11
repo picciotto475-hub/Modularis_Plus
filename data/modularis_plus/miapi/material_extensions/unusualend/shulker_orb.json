@@ -1,0 +1,235 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/shulker_orb",
+  "groups": [
+    "modularis_plus_ender",
+    "modularis_plus_levitating"
+  ],
+  "modularis_plus_count_ender": 1,
+  "modularis_plus_count_levitating": 1,
+  "properties": {
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_shulker_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.shulker_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shulker_guard.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_drift": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.drift"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.drift.description"
+          }
+        },
+        "modularis_plus_far_reach": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.far_reach"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.far_reach.description"
+          }
+        },
+        "modularis_plus_gentle_descent": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.gentle_descent"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.gentle_descent.description"
+          }
+        },
+        "modularis_plus_moonwalker": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.moonwalker"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.moonwalker.description"
+          }
+        },
+        "modularis_plus_pixie": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pixie"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pixie.description"
+          }
+        },
+        "modularis_plus_rift_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_knuckles.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_rift_shot": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_shot"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_shot.description"
+          }
+        },
+        "modularis_plus_updraft_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.updraft_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.updraft_arrow.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_aero_leggings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.aero_leggings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.aero_leggings.description"
+          }
+        },
+        "modularis_plus_dragon_wings": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.dragon_wings"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dragon_wings.description"
+          }
+        },
+        "modularis_plus_ender_glide": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.ender_glide"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ender_glide.description"
+          }
+        },
+        "modularis_plus_glider_boots": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.glider_boots"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glider_boots.description"
+          }
+        },
+        "modularis_plus_sky_dancer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.sky_dancer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.sky_dancer.description"
+          }
+        },
+        "modularis_plus_storm_rider": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.storm_rider"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.storm_rider.description"
+          }
+        },
+        "modularis_plus_void_drift": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.void_drift"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.void_drift.description"
+          }
+        },
+        "modularis_plus_wind_visor": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.wind_visor"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wind_visor.description"
+          }
+        }
+      }
+    }
+  }
+}

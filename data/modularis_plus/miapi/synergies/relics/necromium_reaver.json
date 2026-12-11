@@ -1,0 +1,89 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "caverns_and_chasms"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_necromium_reaver",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "caverns_and_chasms:vampirism",
+          "duration": 100,
+          "probability": 1.0,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "entity_damage": {
+        "modularis_plus:relic_undead": {
+          "entities": [
+            "minecraft:zombie",
+            "minecraft:skeleton",
+            "minecraft:husk",
+            "minecraft:stray",
+            "minecraft:drowned",
+            "minecraft:wither_skeleton",
+            "minecraft:zombie_villager",
+            "minecraft:phantom",
+            "minecraft:zombified_piglin"
+          ],
+          "strength": "8"
+        }
+      },
+      "on_kill_potion": [
+        {
+          "potion": "caverns_and_chasms:rewind",
+          "duration": 100,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_necromium_reaver": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.necromium_reaver"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.necromium_reaver.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜎󶜥󶜣󶜲󶜯󶜴󶜩󶜣󶛠󶜈󶜡󶜲󶜶󶜥󶜳󶜴",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

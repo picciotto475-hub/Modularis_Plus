@@ -1,0 +1,73 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "primal"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "primal",
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_trident",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handle/polearm",
+                  "data": {
+                    "miapi:material": "modularis:primal/whitetail_deer_antler",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "polearm_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_shark_tooth_trident"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "0": {
+                      "key": "tm_arsenal:blade/trident",
+                      "data": {
+                        "miapi:material": "modularis:primal/shark_tooth"
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶚳󶛈󶛁󶛒󶛋󶚀󶚴󶛏󶛏󶛔󶛈󶚀󶚴󶛒󶛉󶛄󶛅󶛎󶛔\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "epic"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_charged"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "0.08*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_charged]-1)))+0.07*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_charged]-1))-1))+0.1*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_charged]-1))-2)",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "durability": {
+        "operation": "**",
+        "value": "0-0.1*min(3,max(0,[collect.add.material.modularis_plus_count_charged]-1))"
+      },
+      "gui_stat": {
+        "modularis_plus_live_wire": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_charged]-1))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.live_wire"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.live_wire.description"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "adastraplanets"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_armory"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "adastraplanets",
+        "tm_armory"
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/pluto"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/pluto_crates"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/charon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/charon_crates"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/eris"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/eris_crates"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/dysnomia"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/dysnomia_crates"
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.01
+    }
+  ],
+  "table": "modularis_plus:relics/always/umbrite_voidwalker_greaves"
+}

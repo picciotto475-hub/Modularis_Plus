@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_frostbound_fang",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 6,
+          "duration": 40,
+          "probability": 0.25,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:mining_fatigue",
+          "amplifier": 2,
+          "duration": 40,
+          "probability": 0.25,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_frostbound_fang": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.frostbound_fang"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.frostbound_fang.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙆󶙲󶙯󶙺󶙥󶙮󶘠󶙂󶙩󶙴󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "fangs_n_claws"
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "mod_loaded",
+            "mod": "ad_astra"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "orevolution"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "unusualend"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "adastraplanets"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "galosphere"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "silentgems"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "the_beyond"
+          },
+          {
+            "type": "mod_loaded",
+            "mod": "irons_jewelry"
+          }
+        ]
+      }
+    ]
+  },
+  "key": "modularis:fangs_n_claws/chitin",
+  "properties": {
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_moonlit_hunt": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.moonlit_hunt"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.moonlit_hunt.description"
+          }
+        }
+      }
+    }
+  }
+}

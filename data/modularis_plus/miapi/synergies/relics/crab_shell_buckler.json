@@ -1,0 +1,73 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "quark"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_crab_shell_buckler",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 1,
+          "duration": 60,
+          "probability": 0.3
+        }
+      ],
+      "passive_potion": [
+        {
+          "potion": "minecraft:water_breathing",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_crab_shell_buckler": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.crab_shell_buckler"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.crab_shell_buckler.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙓󶙨󶙥󶙬󶙬󶙧󶙵󶙡󶙲󶙤",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

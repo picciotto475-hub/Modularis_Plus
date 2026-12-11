@@ -1,0 +1,78 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "galosphere"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_lumiere_lantern_hammer",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "emissive": {
+        "sky": 15,
+        "block": 15
+      },
+      "on_attack_potion": [
+        {
+          "potion": "galosphere:astral",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:glowing",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_lumiere_lantern_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.lumiere_lantern_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.lumiere_lantern_hammer.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚬󶛕󶛍󶛉󶛅󶛒󶛅󶚀󶚧󶛌󶛏󶛗",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

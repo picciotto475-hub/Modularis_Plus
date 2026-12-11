@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "supported_formats": [
+      34,
+      48
+    ],
+    "description": "Modularis Plus 1.0.0 - groups, synergies and relics"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/hammer"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/shovel"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/excavator"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/axe_throwing"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_raw"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "mining_shape": [
+        {
+          "condition": {
+            "type": "block_tag",
+            "tags": [
+              "mineable/pickaxe",
+              "mineable/shovel"
+            ]
+          },
+          "mode": {
+            "type": "staggered",
+            "speed": "5"
+          },
+          "shape": {
+            "type": "cube",
+            "width": "3",
+            "height": "3",
+            "depth": "1"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "-0.4",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_earthshaker": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.earthshaker"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.earthshaker.description"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "key": "miapi:scute/armadillo",
+  "groups": [
+    "modularis_plus_feral",
+    "modularis_plus_shelled"
+  ],
+  "modularis_plus_count_feral": 1,
+  "modularis_plus_count_scute": 1,
+  "modularis_plus_count_shelled": 1,
+  "properties": {
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_hunter_s_mark": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.hunter_s_mark"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hunter_s_mark.description"
+          }
+        },
+        "modularis_plus_savagery": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.savagery"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.savagery.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_carapace": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.carapace"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.carapace.description"
+          }
+        },
+        "modularis_plus_curl_up": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.curl_up"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.curl_up.description"
+          }
+        },
+        "modularis_plus_frostbite": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.frostbite"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.frostbite.description"
+          }
+        },
+        "modularis_plus_hard_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.hard_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hard_guard.description"
+          }
+        },
+        "modularis_plus_hunker_down": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.hunker_down"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hunker_down.description"
+          }
+        },
+        "modularis_plus_iron_maiden": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.iron_maiden"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.iron_maiden.description"
+          }
+        },
+        "modularis_plus_juggernaut": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.juggernaut"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.juggernaut.description"
+          }
+        },
+        "modularis_plus_plated_shell": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.plated_shell"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.plated_shell.description"
+          }
+        },
+        "modularis_plus_shell_gauntlets": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.shell_gauntlets"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shell_gauntlets.description"
+          }
+        },
+        "modularis_plus_shulker_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.shulker_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shulker_guard.description"
+          }
+        },
+        "modularis_plus_tide_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.tide_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tide_guard.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_beast_claws": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.beast_claws"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.beast_claws.description"
+          }
+        },
+        "modularis_plus_bloodlust": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.bloodlust"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bloodlust.description"
+          }
+        },
+        "modularis_plus_predator": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.predator"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.predator.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_pounce": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pounce"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pounce.description"
+          }
+        }
+      }
+    }
+  }
+}

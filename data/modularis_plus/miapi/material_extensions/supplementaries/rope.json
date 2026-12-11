@@ -1,0 +1,77 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "supplementaries"
+  },
+  "key": "modularis:supplementaries/rope",
+  "groups": [
+    "modularis_plus_verdant"
+  ],
+  "modularis_plus_count_verdant": 1,
+  "properties": {
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_overgrowth": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.overgrowth"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.overgrowth.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_ocean_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.ocean_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ocean_current.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_lumberjack": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.lumberjack"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.lumberjack.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_ability": {
+      "gui_stat": {
+        "modularis_plus_harvest_scythe": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.harvest_scythe"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.harvest_scythe.description"
+          }
+        }
+      }
+    }
+  }
+}

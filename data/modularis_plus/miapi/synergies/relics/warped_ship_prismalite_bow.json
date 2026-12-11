@@ -1,0 +1,70 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "tm_archery"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "unusualend"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_warped_ship_prismalite_bow",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "damage_command": [
+        {
+          "command": [
+            "effect give @s unusualend:crystallization 4 0"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:infinity": "max([old_level],1)"
+      },
+      "gui_stat": {
+        "modularis_plus_relic_warped_ship_prismalite_bow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.warped_ship_prismalite_bow"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.warped_ship_prismalite_bow.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚣󶛒󶛙󶛓󶛔󶛁󶛌󶚀󶚶󶛏󶛌󶛌󶛅󶛙",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

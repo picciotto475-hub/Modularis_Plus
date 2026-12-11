@@ -1,0 +1,91 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/hats/crown"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/socket/helmet"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_aquatic"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:respiration": "max([old_level],2)"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-0.1",
+          "operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_deep_breath": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.deep_breath"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.deep_breath.description"
+          }
+        }
+      }
+    }
+  }
+}

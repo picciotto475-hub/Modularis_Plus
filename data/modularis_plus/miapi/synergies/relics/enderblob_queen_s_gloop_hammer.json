@@ -1,0 +1,74 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "unusualend"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_enderblob_queen_s_gloop_hammer",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "on_attack_potion": [
+        {
+          "potion": "unusualend:ender_infection",
+          "duration": 100,
+          "probability": 1.0,
+          "target_self": false,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "passive_potion": [
+        {
+          "potion": "unusualend:swift_strikes",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_enderblob_queen_s_gloop_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.enderblob_queen_s_gloop_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.enderblob_queen_s_gloop_hammer.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜇󶜬󶜯󶜯󶜰󶛠󶜉󶜮󶜦󶜥󶜣󶜴󶜩󶜯󶜮",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

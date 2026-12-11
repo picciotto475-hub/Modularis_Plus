@@ -1,0 +1,61 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_arsenal"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_jungle_idol_blade",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:looting": "max([old_level],3)",
+        "minecraft:fortune": "max([old_level],3)"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "3",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_jungle_idol_blade": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.jungle_idol_blade"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.jungle_idol_blade.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚩󶛄󶛏󶛌󶚇󶛓󶚀󶚦󶛏󶛒󶛔󶛕󶛎󶛅",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

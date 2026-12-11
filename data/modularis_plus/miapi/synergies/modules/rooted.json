@@ -1,0 +1,138 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/belt"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/leg_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/leg_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/belt"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/leg_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/leg_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/belt"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/leg_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/leg_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/belt"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/leg_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/leg_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/belt"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/leg_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/leg_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/socket/belt"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/wing/leg_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/wing/leg_right"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_heavy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.15",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "-0.15",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_rooted": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.rooted"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rooted.description"
+          }
+        }
+      }
+    }
+  }
+}

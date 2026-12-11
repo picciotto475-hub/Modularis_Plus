@@ -1,0 +1,96 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_refined"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_charged"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_charged"
+                }
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "and",
+                  "conditions": [
+                    {
+                      "type": "material_group",
+                      "material_group": "modularis_plus_charged"
+                    },
+                    {
+                      "type": "not",
+                      "condition": {
+                        "type": "material_group",
+                        "material_group": "modularis_plus_refined"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "other_module",
+                "condition": {
+                  "type": "material_group",
+                  "material_group": "modularis_plus_refined"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "module",
+        "module": "tm_arsenal:handle/tool"
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:efficiency": "max([old_level],2*min(1,min(3,max(0,[collect.add.material.modularis_plus_count_refined]+[collect.add.material.modularis_plus_count_charged]-2)))+1*min(1,max(0,min(3,max(0,[collect.add.material.modularis_plus_count_refined]+[collect.add.material.modularis_plus_count_charged]-2))-1))+2*max(0,min(3,max(0,[collect.add.material.modularis_plus_count_refined]+[collect.add.material.modularis_plus_count_charged]-2))-2))"
+      }
+    }
+  }
+}

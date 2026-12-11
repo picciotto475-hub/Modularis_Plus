@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "irons_spellbooks"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_sanctified_blade",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:relic_divine_grace",
+          "type": "miapi:command",
+          "priority": 6,
+          "data": {
+            "command": [
+              "execute store result score @s mp_relic run return 7"
+            ],
+            "min_hold": 15,
+            "cooldown": 900
+          }
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_sanctified_blade": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.sanctified_blade"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.sanctified_blade.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚤󶛉󶛖󶛉󶛎󶛅󶚀󶚧󶛒󶛁󶛃󶛅",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

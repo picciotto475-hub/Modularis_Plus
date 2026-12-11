@@ -1,0 +1,81 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "aquaculture"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_neptunium_fisher_s_trident",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "minecraft:water_breathing",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:dolphins_grace",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:impaling": "max([old_level],5)"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "5",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_neptunium_fisher_s_trident": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.neptunium_fisher_s_trident"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.neptunium_fisher_s_trident.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜎󶜥󶜰󶜴󶜵󶜮󶜥󶛧󶜳󶛠󶜂󶜬󶜥󶜳󶜳󶜩󶜮󶜧",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

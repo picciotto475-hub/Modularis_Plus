@@ -1,0 +1,65 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "tm_archery"
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_voidstep_arrow",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "damage_command": [
+        {
+          "command": [
+            "tp @s ~ ~8 ~"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        },
+        {
+          "command": [
+            "effect give @s minecraft:glowing 10 0"
+          ],
+          "runAt": "DEFENDER",
+          "onRangedAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_voidstep_arrow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.voidstep_arrow"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.voidstep_arrow.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙓󶙫󶙹󶙷󶙡󶙲󶙤󶘠󶙅󶙸󶙩󶙬󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

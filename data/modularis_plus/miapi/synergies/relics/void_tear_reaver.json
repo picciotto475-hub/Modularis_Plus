@@ -1,0 +1,68 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "reliquary"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_void_tear_reaver",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis_plus:relic/chance_25 run function modularis_plus:relic/void_rift"
+          ],
+          "runAt": "DEFENDER",
+          "onMeleeAttack": true
+        }
+      ],
+      "mining_telekinesis": true,
+      "gui_stat": {
+        "modularis_plus_relic_void_tear_reaver": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.void_tear_reaver"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.void_tear_reaver.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜖󶜯󶜩󶜤󶛠󶜒󶜩󶜦󶜴",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

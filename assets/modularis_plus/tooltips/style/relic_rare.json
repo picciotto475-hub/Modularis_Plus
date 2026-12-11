@@ -1,0 +1,12 @@
+{
+  "panel": "modularis_plus:rare",
+  "frame": "modularis_plus:rare",
+  "slot": "modularis_plus:rare",
+  "icon": "modularis_plus:rare",
+  "effects": [
+    "modularis_plus:rare_rim",
+    "modularis_plus:rare_shimmer",
+    "modularis_plus:rare_frost_snowflake",
+    "modularis_plus:rare_frost_star"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_pickaxe",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handle/tool",
+                  "data": {
+                    "miapi:material": "miapi:wood/wood",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "tool_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_trail_seeker"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "guard": {
+                      "key": "tm_arsenal:guard/tool_adapter",
+                      "child": {
+                        "tool_head": {
+                          "key": "tm_arsenal:tool/pickaxe_front",
+                          "data": {
+                            "miapi:material": "miapi:stone/stone"
+                          },
+                          "child": {
+                            "tool_back": {
+                              "key": "tm_arsenal:tool/pickaxe_back",
+                              "data": {
+                                "miapi:material": "miapi:stone/stone"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶙔󶙲󶙡󶙩󶙬󶘠󶙓󶙥󶙥󶙫󶙥󶙲\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "rare"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

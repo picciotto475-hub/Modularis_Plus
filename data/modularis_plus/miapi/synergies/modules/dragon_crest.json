@@ -1,0 +1,94 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/hats/crown"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/helmet"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/socket/helmet"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_draconic"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.elytra_glide_efficiency",
+          "value": "20",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "-0.1",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_dragon_crest": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.dragon_crest"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.dragon_crest.description"
+          }
+        }
+      }
+    }
+  }
+}

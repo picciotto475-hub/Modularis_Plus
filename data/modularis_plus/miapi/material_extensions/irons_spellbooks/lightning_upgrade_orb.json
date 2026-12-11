@@ -1,0 +1,223 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "key": "modularis:irons_spellbooks/lightning_upgrade_orb",
+  "groups": [
+    "modularis_plus_arcane",
+    "modularis_plus_charged"
+  ],
+  "modularis_plus_count_arcane": 1,
+  "modularis_plus_count_charged": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_burnout": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.burnout"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.burnout.description"
+          }
+        },
+        "modularis_plus_live_wire": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.live_wire"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.live_wire.description"
+          }
+        },
+        "modularis_plus_quicksilver": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.quicksilver"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.quicksilver.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_static_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.static_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.static_current.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_overclocked": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.overclocked"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.overclocked.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_arcane_flow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_flow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_flow.description"
+          }
+        },
+        "modularis_plus_arcane_focus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_focus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_focus.description"
+          }
+        },
+        "modularis_plus_channeling_grip": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.channeling_grip"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.channeling_grip.description"
+          }
+        },
+        "modularis_plus_forbidden_arts": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.forbidden_arts"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.forbidden_arts.description"
+          }
+        },
+        "modularis_plus_mana_core": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.mana_core"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.mana_core.description"
+          }
+        },
+        "modularis_plus_spellfist": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.spellfist"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.spellfist.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_arcane_bow": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_bow"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_bow.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_ability": {
+      "gui_stat": {
+        "modularis_plus_shock_gauntlets": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.shock_gauntlets"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.shock_gauntlets.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_rocket_harness": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.rocket_harness"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rocket_harness.description"
+          }
+        },
+        "modularis_plus_thruster_boots": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.thruster_boots"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.thruster_boots.description"
+          }
+        }
+      }
+    }
+  }
+}

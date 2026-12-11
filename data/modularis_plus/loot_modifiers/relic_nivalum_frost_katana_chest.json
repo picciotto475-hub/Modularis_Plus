@@ -1,0 +1,58 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "adastraplanets"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "adastraplanets",
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/europa"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/europa_crates"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/enceladus"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/enceladus_crates"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/triton"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/triton_crates"
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.03
+    }
+  ],
+  "table": "modularis_plus:relics/always/nivalum_frost_katana"
+}

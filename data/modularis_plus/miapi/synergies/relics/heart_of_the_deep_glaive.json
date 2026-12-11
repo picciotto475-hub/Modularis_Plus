@@ -1,0 +1,79 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "deeperdarker"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_heart_of_the_deep_glaive",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "deeperdarker:sculk_affinity",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        },
+        {
+          "potion": "minecraft:night_vision",
+          "probability": 1,
+          "equipment_slot": "mainhand"
+        }
+      ],
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis_plus:relic/chance_25 run function modularis_plus:relic/sonic_pulse"
+          ],
+          "runAt": "DEFENDER",
+          "onMeleeAttack": true
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_heart_of_the_deep_glaive": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.heart_of_the_deep_glaive"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.heart_of_the_deep_glaive.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜁󶜢󶜹󶜳󶜳󶜡󶜬󶛠󶜅󶜣󶜨󶜯",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

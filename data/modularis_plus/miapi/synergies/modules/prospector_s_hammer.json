@@ -1,0 +1,81 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/hammer"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/shovel"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/excavator"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/axe_throwing"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_precious"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "1",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "durability": {
+        "operation": "**",
+        "value": "-0.25"
+      },
+      "gui_stat": {
+        "modularis_plus_prospector_s_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.prospector_s_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.prospector_s_hammer.description"
+          }
+        }
+      }
+    }
+  }
+}

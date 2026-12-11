@@ -1,0 +1,150 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/wilden_horn",
+  "groups": [
+    "modularis_plus_thorned"
+  ],
+  "modularis_plus_count_bone": 1,
+  "modularis_plus_count_thorned": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_pierce": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.pierce"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pierce.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_barbed": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.barbed"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.barbed.description"
+          }
+        },
+        "modularis_plus_envenom": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.envenom"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.envenom.description"
+          }
+        },
+        "modularis_plus_hunter_s_mark": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.hunter_s_mark"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.hunter_s_mark.description"
+          }
+        },
+        "modularis_plus_ossuary": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.ossuary"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ossuary.description"
+          }
+        },
+        "modularis_plus_serrated": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.serrated"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.serrated.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_iron_maiden": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.iron_maiden"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.iron_maiden.description"
+          }
+        },
+        "modularis_plus_retaliation": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.retaliation"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.retaliation.description"
+          }
+        },
+        "modularis_plus_spiked_knuckles": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.spiked_knuckles"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.spiked_knuckles.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_taut_draw": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.taut_draw"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.taut_draw.description"
+          }
+        }
+      }
+    }
+  }
+}

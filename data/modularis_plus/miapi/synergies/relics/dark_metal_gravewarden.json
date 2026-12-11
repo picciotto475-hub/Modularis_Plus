@@ -1,0 +1,80 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "born_in_chaos_v1"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_armory"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_dark_metal_gravewarden",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "6",
+          "operation": "+"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:wither",
+          "duration": 60,
+          "probability": 0.25,
+          "target_self": false
+        },
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "probability": 0.25,
+          "target_self": false
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_dark_metal_gravewarden": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.dark_metal_gravewarden"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.dark_metal_gravewarden.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙇󶙲󶙡󶙶󶙥󶘠󶙗󶙡󶙲󶙤",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

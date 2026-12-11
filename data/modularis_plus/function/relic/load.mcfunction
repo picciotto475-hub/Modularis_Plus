@@ -1,0 +1,9 @@
+scoreboard objectives add mp_relic dummy
+scoreboard objectives remove mp_relic_rift_step
+scoreboard objectives remove mp_relic_stormcall
+scoreboard objectives remove mp_relic_moonleap
+scoreboard objectives remove mp_relic_alpha_howl
+scoreboard objectives remove mp_relic_ender_restoration
+scoreboard objectives remove mp_relic_dragon_breath
+scoreboard objectives remove mp_relic_divine_grace
+scoreboard objectives remove mp_relic_hex

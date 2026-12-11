@@ -1,0 +1,58 @@
+{
+  "load_condition": {
+    "type": "or",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "ad_astra"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "orevolution"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "unusualend"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "adastraplanets"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "galosphere"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "silentgems"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "the_beyond"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "irons_jewelry"
+      }
+    ]
+  },
+  "key": "miapi:glass/tinted",
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_backstab": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.backstab"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.backstab.description"
+          }
+        }
+      }
+    }
+  }
+}

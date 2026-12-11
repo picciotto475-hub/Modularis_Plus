@@ -1,0 +1,12 @@
+{
+  "item.modifiers.mainhand": "§7⚔ In Main Hand",
+  "item.modifiers.offhand": "§7⚔ In Off Hand",
+  "item.modifiers.hand": "§7⚔ When Held",
+  "item.modifiers.head": "§7⛉ On Head",
+  "item.modifiers.chest": "§7⛉ On Body",
+  "item.modifiers.legs": "§7⛉ On Legs",
+  "item.modifiers.feet": "§7⛉ On Feet",
+  "item.modifiers.armor": "§7⛉ When Worn",
+  "item.modifiers.body": "§7⛉ When Equipped",
+  "item.modifiers.any": "§7⛉ When Equipped"
+}

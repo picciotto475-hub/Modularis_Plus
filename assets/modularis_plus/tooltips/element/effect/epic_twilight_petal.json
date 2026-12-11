@@ -1,0 +1,16 @@
+{
+  "type": "obscure_tooltips:inward_particle",
+  "particle": {
+    "type": "obscure_tooltips:texture",
+    "texture": "modularis_plus:textures/gui/tooltip/particle_twilight_petal.png",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "rotation": 0.0
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "tm_armory"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "unusualend"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_spectral_cloth_stride_boots",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "passive_potion": [
+        {
+          "potion": "unusualend:spectral_stride",
+          "probability": 1
+        }
+      ],
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-1.0",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_spectral_cloth_stride_boots": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.spectral_cloth_stride_boots"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.spectral_cloth_stride_boots.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙓󶙰󶙥󶙣󶙴󶙲󶙡󶙬󶘠󶙓󶙴󶙲󶙩󶙤󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "material_group",
+          "material_group": "modularis_plus_slimy"
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.1*min(3,max(0,[collect.add.material.modularis_plus_count_slimy]-1))",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0-0.05*min(3,max(0,[collect.add.material.modularis_plus_count_slimy]-1))",
+          "operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_bouncy": {
+          "value": "min(3,max(0,[collect.add.material.modularis_plus_count_slimy]-1))",
+          "min": "0",
+          "max": "3",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.bouncy"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bouncy.description"
+          }
+        }
+      }
+    }
+  }
+}

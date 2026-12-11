@@ -1,0 +1,75 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "immersiveores"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_vibranium_shield_of_valor",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "1",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:instant_damage",
+          "amplifier": 1,
+          "duration": 1,
+          "probability": 0.3,
+          "target_self": false
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_vibranium_shield_of_valor": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_legendary",
+          "header": {
+            "translate": "modularis_plus.relic.vibranium_shield_of_valor"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.vibranium_shield_of_valor.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "✹ ",
+                "color": "gold"
+              },
+              {
+                "text": "󶜌󶜥󶜧󶜥󶜮󶜤󶜡󶜲󶜹󶛠󶜒󶜥󶜬󶜩󶜣󶛠󶛭󶛠󶜖󶜩󶜢󶜲󶜡󶜮󶜩󶜵󶜭󶛠󶜃󶜯󶜲󶜥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

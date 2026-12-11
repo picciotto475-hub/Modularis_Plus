@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "adastraplanets"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_archery"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "adastraplanets",
+        "tm_archery"
+      ]
+    }
+  ],
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/uranus"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/uranus_crates"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/neptune"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "adastraplanets:chests/abandoned_camp/neptune_crates"
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.02
+    }
+  ],
+  "table": "modularis_plus:relics/always/stormium_arc"
+}

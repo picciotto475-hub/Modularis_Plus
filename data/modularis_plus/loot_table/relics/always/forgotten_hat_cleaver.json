@@ -1,0 +1,86 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "quark"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "quark",
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_axe",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handle/tool",
+                  "data": {
+                    "miapi:material": "modularis:quark/dragon_scale",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "tool_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_forgotten_hat_cleaver"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "guard": {
+                      "key": "tm_arsenal:guard/tool_adapter",
+                      "child": {
+                        "tool_head": {
+                          "key": "tm_arsenal:tool/axe_front",
+                          "data": {
+                            "miapi:material": "modularis:quark/myalite"
+                          },
+                          "child": {
+                            "tool_back": {
+                              "key": "tm_arsenal:tool/tool_back",
+                              "data": {
+                                "miapi:material": "modularis:quark/myalite"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶚦󶛏󶛒󶛇󶛏󶛔󶛔󶛅󶛎󶚀󶚨󶛁󶛔󶚀󶚣󶛌󶛅󶛁󶛖󶛅󶛒\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "epic"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

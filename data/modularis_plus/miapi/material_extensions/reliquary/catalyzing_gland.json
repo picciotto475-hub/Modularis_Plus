@@ -1,0 +1,191 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/catalyzing_gland",
+  "groups": [
+    "modularis_plus_venomous",
+    "modularis_plus_explosive"
+  ],
+  "modularis_plus_count_explosive": 1,
+  "modularis_plus_count_venomous": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_blast_hammer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.blast_hammer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.blast_hammer.description"
+          }
+        },
+        "modularis_plus_burnout": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.burnout"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.burnout.description"
+          }
+        },
+        "modularis_plus_volatile": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.volatile"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.volatile.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_envenom": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.envenom"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.envenom.description"
+          }
+        },
+        "modularis_plus_toxic_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.toxic_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.toxic_edge.description"
+          }
+        },
+        "modularis_plus_toxic_fumes": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.toxic_fumes"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.toxic_fumes.description"
+          }
+        },
+        "modularis_plus_venom_coat": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.venom_coat"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.venom_coat.description"
+          }
+        },
+        "modularis_plus_viper_s_kiss": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.viper_s_kiss"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.viper_s_kiss.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_craft": {
+      "gui_stat": {
+        "modularis_plus_blast_mining": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.blast_mining"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.blast_mining.description"
+          }
+        },
+        "modularis_plus_demolisher": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:craft",
+          "header": {
+            "translate": "modularis_plus.synergy.demolisher"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.demolisher.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_wildfire": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.wildfire"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.wildfire.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_burst": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.burst"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.burst.description"
+          }
+        },
+        "modularis_plus_toxin": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.toxin"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.toxin.description"
+          }
+        }
+      }
+    }
+  }
+}

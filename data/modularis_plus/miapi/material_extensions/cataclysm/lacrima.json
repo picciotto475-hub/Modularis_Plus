@@ -1,0 +1,142 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "cataclysm"
+  },
+  "key": "modularis:cataclysm/lacrima",
+  "groups": [
+    "modularis_plus_mythic"
+  ],
+  "modularis_plus_count_crystal": 1,
+  "modularis_plus_count_mythic": 1,
+  "properties": {
+    "modularis_plus_synergies_balance": {
+      "gui_stat": {
+        "modularis_plus_crystal_edge": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.crystal_edge"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.crystal_edge.description"
+          }
+        },
+        "modularis_plus_faceted": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.faceted"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.faceted.description"
+          }
+        },
+        "modularis_plus_glass_cannon": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.glass_cannon"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.glass_cannon.description"
+          }
+        },
+        "modularis_plus_legacy": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.legacy"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.legacy.description"
+          }
+        },
+        "modularis_plus_legendary": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:balance",
+          "header": {
+            "translate": "modularis_plus.synergy.legendary"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.legendary.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_titan_s_maul": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.titan_s_maul"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.titan_s_maul.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_trophy": {
+      "gui_stat": {
+        "modularis_plus_slayer_s_triumph": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:trophy",
+          "header": {
+            "translate": "modularis_plus.synergy.slayer_s_triumph"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.slayer_s_triumph.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_arcane_focus": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.arcane_focus"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.arcane_focus.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_marksman": {
+      "gui_stat": {
+        "modularis_plus_endless_quiver": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.endless_quiver"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.endless_quiver.description"
+          }
+        }
+      }
+    }
+  }
+}

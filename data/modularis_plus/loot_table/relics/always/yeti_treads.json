@@ -1,0 +1,76 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_armory"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tm_armory",
+        "twilightforest"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_boots",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_armory:armor/boots",
+                  "child": {
+                    "boot_left": {
+                      "key": "tm_armory:armor/default/boot_left",
+                      "data": {
+                        "miapi:material": "modularis:twilightforest/alpha_yeti_fur"
+                      }
+                    },
+                    "boot_right": {
+                      "key": "tm_armory:armor/default/boot_right",
+                      "data": {
+                        "miapi:material": "modularis:twilightforest/alpha_yeti_fur"
+                      }
+                    }
+                  },
+                  "data": {
+                    "miapi:properties": {
+                      "module_tag": [
+                        "underarmor",
+                        "underboots",
+                        "modularis_plus_relic_yeti_treads"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶚹󶛅󶛔󶛉󶚀󶚴󶛒󶛅󶛁󶛄󶛓\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "epic"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

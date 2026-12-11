@@ -1,0 +1,130 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "upgrade_aquatic"
+  },
+  "key": "modularis:upgrade_aquatic/prismarine_rod",
+  "groups": [
+    "modularis_plus_aquatic"
+  ],
+  "modularis_plus_count_aquatic": 1,
+  "modularis_plus_count_rod": 1,
+  "properties": {
+    "modularis_plus_synergies_affliction": {
+      "gui_stat": {
+        "modularis_plus_static_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.static_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.static_current.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_bulwark": {
+      "gui_stat": {
+        "modularis_plus_tide_guard": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:bulwark",
+          "header": {
+            "translate": "modularis_plus.synergy.tide_guard"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tide_guard.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_motion": {
+      "gui_stat": {
+        "modularis_plus_deep_breath": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.deep_breath"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.deep_breath.description"
+          }
+        },
+        "modularis_plus_ocean_current": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.ocean_current"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.ocean_current.description"
+          }
+        },
+        "modularis_plus_pike": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.pike"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.pike.description"
+          }
+        },
+        "modularis_plus_tideborn": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.tideborn"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tideborn.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_runic": {
+      "gui_stat": {
+        "modularis_plus_tide_piercer": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:runic",
+          "header": {
+            "translate": "modularis_plus.synergy.tide_piercer"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.tide_piercer.description"
+          }
+        }
+      }
+    },
+    "modularis_plus_synergies_ability": {
+      "gui_stat": {
+        "modularis_plus_riptide": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:ability",
+          "header": {
+            "translate": "modularis_plus.synergy.riptide"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.riptide.description"
+          }
+        }
+      }
+    }
+  }
+}

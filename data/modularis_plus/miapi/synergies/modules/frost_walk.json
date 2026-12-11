@@ -1,0 +1,112 @@
+{
+  "type": "tag",
+  "tag": "underarmor",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/chain_crafted/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/default/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/heavy/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/scuba/boot_right"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/wing/boot_left"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_armory:armor/wing/boot_right"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_frozen"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:frost_walker": "max([old_level],1)"
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "-0.1",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_frost_walk": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:motion",
+          "header": {
+            "translate": "modularis_plus.synergy.frost_walk"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.frost_walk.description"
+          }
+        }
+      }
+    }
+  }
+}

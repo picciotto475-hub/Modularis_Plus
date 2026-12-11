@@ -1,0 +1,131 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/dagger"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/greatsword"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/katana"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/longsword"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/rapier"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/scythe"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/sickle"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/socket_blade"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/spear"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/throwing_knife"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/trident"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:blade/zweihaender"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/gauntlets"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/katar"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/knuckles"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:handheld/tonfa"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_sanguine"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "leeching": "5",
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "-0.1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_bloodletting": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:affliction",
+          "header": {
+            "translate": "modularis_plus.synergy.bloodletting"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.bloodletting.description"
+          }
+        }
+      }
+    }
+  }
+}

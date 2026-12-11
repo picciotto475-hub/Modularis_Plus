@@ -1,0 +1,98 @@
+{
+  "type": "tag",
+  "tag": "modularis_plus_root",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/hammer"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/shovel"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/excavator"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_arsenal:tool/axe_throwing"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_refined"
+            }
+          ]
+        }
+      },
+      {
+        "type": "and",
+        "conditions": [
+          {
+            "type": "not",
+            "condition": {
+              "type": "module",
+              "module": "tm_arsenal:handle/tool"
+            }
+          },
+          {
+            "type": "not",
+            "condition": {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/arrow_holder"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:bow/handle/sniper"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/stock/magazine"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:crossbow/stock/normal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "fake_enchants": {
+        "minecraft:sharpness": "max([old_level],2)"
+      }
+    }
+  }
+}

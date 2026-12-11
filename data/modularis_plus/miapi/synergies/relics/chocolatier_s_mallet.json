@@ -1,0 +1,85 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "create"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "create_confectionery"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tm_arsenal"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_chocolatier_s_mallet",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "ability_context": [
+        {
+          "id": "modularis_plus:relic_eat",
+          "type": "miapi:eat",
+          "priority": 6,
+          "data": {
+            "nutrition": 4,
+            "saturation": 0.6,
+            "eat_ticks": 32,
+            "cooldown": 100,
+            "durability": 10,
+            "effects": [
+              {
+                "effect": {
+                  "id": "minecraft:speed",
+                  "duration": 200
+                },
+                "probability": 1.0
+              }
+            ]
+          }
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_chocolatier_s_mallet": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_rare",
+          "header": {
+            "translate": "modularis_plus.relic.chocolatier_s_mallet"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.chocolatier_s_mallet.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❂ ",
+                "color": "aqua"
+              },
+              {
+                "text": "󶙒󶙡󶙲󶙥󶘠󶙒󶙥󶙬󶙩󶙣󶘠󶘭󶘠󶙓󶙷󶙥󶙥󶙴󶘠󶙂󶙩󶙴󶙥",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

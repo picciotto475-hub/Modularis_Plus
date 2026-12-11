@@ -1,0 +1,12 @@
+{
+  "panel": "modularis_plus:legendary",
+  "frame": "modularis_plus:legendary",
+  "slot": "modularis_plus:legendary",
+  "icon": "modularis_plus:legendary",
+  "effects": [
+    "modularis_plus:legendary_rim",
+    "modularis_plus:legendary_shimmer",
+    "modularis_plus:legendary_sun_sparkle",
+    "modularis_plus:legendary_sun_ember"
+  ]
+}

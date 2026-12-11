@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "tm_armory"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "twilightforest"
+      }
+    ]
+  },
+  "type": "tag",
+  "tag": "modularis_plus_relic_yeti_treads",
+  "condition": {
+    "type": "true"
+  },
+  "properties": {
+    "merge": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ],
+      "fake_enchants": {
+        "minecraft:frost_walker": "max([old_level],2)"
+      },
+      "on_hit_potion": [
+        {
+          "potion": "twilightforest:frosted",
+          "duration": 80,
+          "probability": 1.0,
+          "target_self": false
+        }
+      ],
+      "gui_stat": {
+        "modularis_plus_relic_yeti_treads": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:relic_epic",
+          "header": {
+            "translate": "modularis_plus.relic.yeti_treads"
+          },
+          "description": {
+            "translate": "modularis_plus.relic.yeti_treads.description"
+          }
+        }
+      },
+      "item_lore": [
+        {
+          "text": {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "❖ ",
+                "color": "blue"
+              },
+              {
+                "text": "󶚥󶛐󶛉󶛃󶚀󶚲󶛅󶛌󶛉󶛃󶚀󶚍󶚀󶚳󶛎󶛏󶛗󶛂󶛏󶛕󶛎󶛄󶚀󶚳󶛔󶛒󶛉󶛄󶛅",
+                "color": "white"
+              }
+            ]
+          },
+          "position": "top",
+          "priority": 0.0
+        }
+      ]
+    }
+  }
+}

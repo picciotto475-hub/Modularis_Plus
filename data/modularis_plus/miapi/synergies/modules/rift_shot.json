@@ -1,0 +1,124 @@
+{
+  "type": "tag",
+  "tag": "arrow",
+  "condition": {
+    "type": "and",
+    "conditions": [
+      {
+        "type": "not",
+        "condition": {
+          "type": "parent",
+          "condition": {
+            "type": "true"
+          }
+        }
+      },
+      {
+        "type": "other_module",
+        "condition": {
+          "type": "and",
+          "conditions": [
+            {
+              "type": "or",
+              "conditions": [
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/chorus_fruit"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/ender_pearl"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/explosive"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/ice"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/lighting_rod"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/message"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/head/potion"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/shaft/normal"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/shaft/reinforced"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/shaft/tension"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/tail/fins"
+                },
+                {
+                  "type": "module",
+                  "module": "tm_archery:arrow/tail/fletching"
+                }
+              ]
+            },
+            {
+              "type": "material_group",
+              "material_group": "modularis_plus_ender"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "properties": {
+    "merge": {
+      "is_enderpearl": true,
+      "projectile_damage": {
+        "operation": "+",
+        "value": "-30"
+      },
+      "gui_stat": {
+        "modularis_plus_rift_shot": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:marksman",
+          "header": {
+            "translate": "modularis_plus.synergy.rift_shot"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.rift_shot.description"
+          }
+        }
+      },
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      },
+      "glint_settings": {
+        "is_item": true,
+        "should_render_glint": true,
+        "speed": 1.0,
+        "rainbow_speed": 1.0,
+        "strength": 1.0,
+        "colors": [
+          -1068105899,
+          -1056964609
+        ]
+      }
+    }
+  }
+}

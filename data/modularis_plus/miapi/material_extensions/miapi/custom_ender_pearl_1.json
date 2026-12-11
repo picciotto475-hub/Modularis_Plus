@@ -1,0 +1,58 @@
+{
+  "load_condition": {
+    "type": "or",
+    "conditions": [
+      {
+        "type": "mod_loaded",
+        "mod": "aether"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "ad_astra"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "adastraplanets"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "unusualend"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "tconstruct"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "silentgems"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "ars_nouveau"
+      },
+      {
+        "type": "mod_loaded",
+        "mod": "deep_aether"
+      }
+    ]
+  },
+  "key": "miapi:custom/ender_pearl",
+  "properties": {
+    "modularis_plus_synergies_aerial": {
+      "gui_stat": {
+        "modularis_plus_void_drift": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "group": "modularis_plus:aerial",
+          "header": {
+            "translate": "modularis_plus.synergy.void_drift"
+          },
+          "description": {
+            "translate": "modularis_plus.synergy.void_drift.description"
+          }
+        }
+      }
+    }
+  }
+}

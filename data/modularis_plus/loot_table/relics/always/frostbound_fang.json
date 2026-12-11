@@ -1,0 +1,75 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tm_arsenal"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tm_arsenal"
+      ]
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "miapi:modular_dagger",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "miapi:item_module": {
+                  "key": "tm_arsenal:handle/sword",
+                  "data": {
+                    "miapi:material": "miapi:wood/wood",
+                    "miapi:properties": {
+                      "module_tag": [
+                        "default",
+                        "handheld",
+                        "two_handed_handle",
+                        "normal_handle",
+                        "modularis_plus_root",
+                        "modularis_plus_relic_frostbound_fang"
+                      ],
+                      "copy_parent_material": false
+                    }
+                  },
+                  "child": {
+                    "guard": {
+                      "key": "tm_arsenal:blade/dagger",
+                      "data": {
+                        "miapi:material": "miapi:bone/bone"
+                      }
+                    },
+                    "pommel": {
+                      "key": "tm_arsenal:pommel/round",
+                      "data": {
+                        "miapi:material": "miapi:wood/wood"
+                      }
+                    }
+                  }
+                },
+                "minecraft:custom_name": "{\"text\": \"\", \"italic\": false, \"extra\": [{\"text\": \"󶙆󶙲󶙯󶙳󶙴󶙢󶙯󶙵󶙮󶙤󶘠󶙆󶙡󶙮󶙧\", \"color\": \"white\"}]}",
+                "minecraft:custom_data": {
+                  "modularis_plus_relic": "rare"
+                }
+              }
+            },
+            {
+              "function": "miapi:module_swap",
+              "chance": 0.0,
+              "allow_stackable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
